@@ -1,0 +1,104 @@
+{
+	id: "4553ACD5DD998CB8"
+	loot_size: 1
+	order_index: 3
+	rewards: [
+		{
+			count: 4
+			id: "6C3AC15CA162E9D9"
+			item: {
+				count: 1
+				id: "mekanism:crusher"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "5C02D4B92FA58044"
+			item: {
+				count: 1
+				id: "mekanism:alloy_infused"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "0960253CFC0B05AE"
+			item: {
+				count: 1
+				id: "mekanism:basic_mechanical_pipe"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "58DDDCAA8334A387"
+			item: {
+				count: 1
+				id: "mekanism:elite_pressurized_tube"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "1D91644D6CA9B3FC"
+			item: {
+				count: 1
+				id: "mekanism:electrolytic_separator"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "2594964EA225203F"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorcasing"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "430829D41DC08693"
+			item: {
+				count: 1
+				id: "mekanismgenerators:fission_reactor_casing"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "3715EE0B6305181F"
+			item: {
+				count: 1
+				id: "mekanismgenerators:turbine_casing"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "618804AC89E51432"
+			item: {
+				count: 1
+				id: "mekanismgenerators:fusion_reactor_controller"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "6931852EB0C1DC8D"
+			item: {
+				count: 1
+				id: "mekanism:pellet_antimatter"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "016C866277CE8BD6"
+			item: {
+				count: 1
+				id: "mekanism:ingot_osmium"
+			}
+			weight: 2.0f
+		}
+		{ id: "0ABBF6ABDB4FEDF5", item: { count: 1, id: "mekanism:alloy_reinforced" } }
+	]
+}

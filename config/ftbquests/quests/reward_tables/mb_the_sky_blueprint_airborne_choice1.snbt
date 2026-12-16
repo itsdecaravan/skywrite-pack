@@ -1,0 +1,31 @@
+{
+	id: "13C8171CECC86E02"
+	loot_size: 1
+	order_index: 26
+	rewards: [
+		{
+			count: 4
+			id: "5BF2D068E4C03C4B"
+			item: {
+				count: 1
+				id: "createpropulsion:platinum_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "408AAD72C7D1D90F"
+			item: {
+				count: 1
+				id: "createpropulsion:thruster"
+			}
+		}
+		{
+			count: 8
+			id: "277DE543676791B0"
+			item: {
+				count: 1
+				id: "createpropulsion:wing"
+			}
+		}
+	]
+}

@@ -1,0 +1,312 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mb_the_sky_blueprint"
+	group: "31A2EB16EE709720"
+	icon: {
+		id: "createpropulsion:wing"
+	}
+	id: "2F1C2CC7184C9D9D"
+	images: [
+		{
+			alpha: 210
+			color: 10450207
+			height: 2.5d
+			id: "35DC5967D487A2EA"
+			image: "#9F751F"
+			order: -5
+			rotation: 0.0d
+			width: 4.75d
+			x: 4.75d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 2958094
+			height: 2.25d
+			id: "58E717B2910B852D"
+			image: "#2D230E"
+			order: -4
+			rotation: 0.0d
+			width: 4.5d
+			x: 4.75d
+			y: 0.5d
+		}
+		{
+			alpha: 210
+			color: 10450207
+			height: 2.5d
+			id: "49A359FF295D54D3"
+			image: "#9F751F"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: 10.25d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 3483920
+			height: 2.25d
+			id: "6DEDC49847B549B9"
+			image: "#352910"
+			order: -4
+			rotation: 0.0d
+			width: 4.75d
+			x: 10.25d
+			y: 0.5d
+		}
+		{
+			alpha: 210
+			color: 10450207
+			height: 2.0d
+			id: "32EAC3A5AC703FA4"
+			image: "#9F751F"
+			order: -5
+			rotation: 0.0d
+			width: 4.0d
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			alpha: 230
+			color: 2958094
+			height: 1.75d
+			id: "68B8FF081F38C6B6"
+			image: "#2D230E"
+			order: -4
+			rotation: 0.0d
+			width: 3.75d
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			height: 4.0d
+			id: "7B94F5530983D45C"
+			image: "item:createpropulsion:thruster"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5CDF31CA2FBAF0C6"]
+			id: "0F31F395FFEA05D0"
+			min_width: 300
+			rewards: [
+				{
+					id: "15F52D7FC389A5E5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "16D36A2CC77527E9"
+					table_id: 7478305604810666348L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				count: 4L
+				id: "42B0092840FAC2AE"
+				item: { count: 1, id: "createpropulsion:wing" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"523F02DFB1F504FA"
+				"7F848749B03420EF"
+			]
+			id: "2B3D0DCBFA8F8BC5"
+			min_width: 300
+			rewards: [
+				{
+					id: "7C4DC196FFE77C13"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "1C6AD2D4E6BB56FF"
+					table_id: 1425414695061843458L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "0A21C303A198F1F0"
+					item: { count: 1, id: "createpropulsion:vector_thruster" }
+					type: "item"
+				}
+				{
+					id: "5E0A5AEC0FF09532"
+					item: { count: 1, id: "createpropulsion:tilt_adapter" }
+					type: "item"
+				}
+			]
+			x: 19.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0F31F395FFEA05D0"]
+			id: "222DC128FDF76AE1"
+			min_width: 300
+			rewards: [
+				{
+					id: "31053514A8334A9E"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3A750511C3EAACBA"
+					table_id: 7478305604810666348L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 3L
+				id: "7E4B7979B2439E3F"
+				item: { count: 1, id: "createpropulsion:platinum_ingot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["222DC128FDF76AE1"]
+			id: "79567E7124B6C2DA"
+			rewards: [
+				{
+					id: "53223697E7B09CFE"
+					table_id: 7478305604810666348L
+					type: "random"
+				}
+				{
+					id: "4AA9D1C6EB1BD173"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "42B213D2F4D23C4D"
+				item: { count: 1, id: "createpropulsion:platinum_casing" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0F31F395FFEA05D0"]
+			hide_dependency_lines: true
+			id: "164A5440466E628C"
+			rewards: [
+				{
+					id: "69CDDC8B96975598"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "2E8A3C4EF33301A3"
+					table_id: 7478305604810666348L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "090B5E7030C2F713"
+				item: { count: 1, id: "create:mechanical_bearing" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["164A5440466E628C"]
+			hide_dependent_lines: true
+			id: "523F02DFB1F504FA"
+			rewards: [
+				{
+					id: "569F9A6A66847CCC"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "414792AA3694B69E"
+					table_id: 7478305604810666348L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "1476631A5DF0F25D"
+				item: { count: 1, id: "createpropulsion:solid_fuel_thruster" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["164A5440466E628C"]
+			hide_dependency_lines: true
+			id: "64EC7D8C264C3374"
+			rewards: [
+				{
+					id: "5D2613D5BA6DBF92"
+					table_id: 7478305604810666348L
+					type: "random"
+				}
+				{
+					id: "77A4C2F8907DCFD7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "73B53727F3C7AA00"
+				item: { count: 1, id: "aeroworks:control_desk" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64EC7D8C264C3374"]
+			id: "7F848749B03420EF"
+			min_width: 300
+			rewards: [
+				{
+					id: "5289BF51B8D527BC"
+					table_id: 7478305604810666348L
+					type: "random"
+				}
+				{
+					id: "3FE28ADB3955D9B2"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "1281894D7B3B33FE"
+				item: { count: 1, id: "aeroworks:throttle_quadrant_module" }
+				type: "item"
+			}]
+			x: 16.0d
+			y: 0.0d
+		}
+	]
+}

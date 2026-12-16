@@ -1,0 +1,31 @@
+{
+	id: "325377B9D31C6FCA"
+	loot_size: 1
+	order_index: 18
+	rewards: [
+		{
+			count: 8
+			id: "7D3DD96F68E90B45"
+			item: {
+				count: 1
+				id: "ad_astra:desh_ingot"
+			}
+		}
+		{
+			count: 4
+			id: "3F1014F5D5F93ACB"
+			item: {
+				count: 1
+				id: "ad_astra:steel_plate"
+			}
+		}
+		{
+			count: 2
+			id: "0D457A8E5533AB77"
+			item: {
+				count: 1
+				id: "ad_astra:oxygen_loader"
+			}
+		}
+	]
+}

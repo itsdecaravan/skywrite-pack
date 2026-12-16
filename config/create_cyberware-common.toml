@@ -1,0 +1,53 @@
+[humanity]
+	#Enable the humanity system. When false, implants cost no humanity, there are no
+	#penalties or psychosis, the humanity HUD is hidden, and drugs are switched off too.
+	enabled = true
+	#When true, surgery is blocked if it would drop the patient below minHumanity.
+	#When false, players may go as low as they like and suffer the consequences.
+	enforceLimit = true
+	# Default: 0
+	# Range: -100 ~ 100
+	minHumanity = 0
+	# Default: 100
+	# Range: 1 ~ 1000
+	startingHumanity = 100
+	#Below this effective humanity: dissociation (nausea, screen distortion).
+	# Default: 25
+	# Range: -100 ~ 1000
+	dissociationThreshold = 25
+	#Below this effective humanity: cyberpsychosis episodes.
+	# Default: 10
+	# Range: -100 ~ 1000
+	psychosisThreshold = 10
+	#Whether cyberpsychosis spawns hallucinations and attacks.
+	psychosisEpisodes = true
+
+[drugs]
+	#Master switch for Chromestatin, Chromestatin Forte, their injectors and the Auto-Injector.
+	#Neuropozyne is always available because surgery uses it as an anesthetic.
+	enabled = true
+	#Repeated doses inside the tolerance window are weaker.
+	tolerance = true
+	#Chromestatin Forte causes withdrawal when it wears off.
+	withdrawal = true
+	#Three stacked doses inside the window cause an overdose.
+	overdose = true
+	# Default: 20
+	# Range: 1 ~ 240
+	toleranceWindowMinutes = 20
+
+[maintenance]
+	#Implants wear down with use and must be repaired at a Robosurgeon.
+	enabled = true
+	#Multiplier for implant wear.
+	# Default: 1.0
+	# Range: 0.0 ~ 100.0
+	wearRate = 1.0
+
+[surgery]
+	#Minimum rotation speed the Robosurgeon needs to operate.
+	# Default: 16
+	# Range: 0 ~ 256
+	minRpm = 16
+	#Operating on a patient without Neuropozyne in their system hurts them.
+	hurtsWithoutAnesthetic = true

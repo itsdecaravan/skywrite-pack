@@ -1,0 +1,31 @@
+{
+	id: "578428ECEA7A506D"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{
+			count: 8
+			id: "16E1D243AC1DD621"
+			item: {
+				count: 1
+				id: "bigreactors:yellorium_ingot"
+			}
+		}
+		{
+			count: 4
+			id: "54813ECAA5775CE3"
+			item: {
+				count: 1
+				id: "bigreactors:graphite_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "7E58C9098D0BAD96"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorcasing"
+			}
+		}
+	]
+}

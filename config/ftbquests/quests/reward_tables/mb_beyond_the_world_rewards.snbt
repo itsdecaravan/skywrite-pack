@@ -1,0 +1,87 @@
+{
+	id: "09FFA9401FD2FED8"
+	loot_size: 1
+	order_index: 19
+	rewards: [
+		{
+			count: 4
+			id: "0C4280428A6AED47"
+			item: {
+				count: 1
+				id: "ad_astra:space_helmet"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "076C99A131232352"
+			item: {
+				count: 1
+				id: "ad_astra:tier_1_rocket"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "51B304400D4899F3"
+			item: {
+				count: 1
+				id: "ad_astra:desh_ingot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "435A51DE220D0AA6"
+			item: {
+				count: 1
+				id: "ad_astra:nasa_workbench"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "721A283ADB6DA132"
+			item: {
+				count: 1
+				id: "ad_astra:space_suit"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "5A5BCF0C71D4C038"
+			item: {
+				count: 1
+				id: "ad_astra:space_pants"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "6E109F3126D3D09B"
+			item: {
+				count: 1
+				id: "ad_astra:space_boots"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "7F1D176A2CD0AEBF"
+			item: {
+				count: 1
+				id: "ad_astra:rocket_fin"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "795E51EC86E02C5F"
+			item: {
+				count: 1
+				id: "ad_astra:oxygen_loader"
+			}
+			weight: 2.0f
+		}
+		{ id: "2B8C7EFC1B323332", item: { count: 1, id: "ad_astra:moon_desh_ore" } }
+	]
+}

@@ -1,0 +1,13 @@
+name = "Belroft Transport Empire (IV / MTS) - Boats, cars, vans, motorcycles & accessories! (Belroft Motor Company)"
+filename = "1.21.1-NeoForge-Belroft-Motors-Mk-18.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "b0771f54d0115ef473c9a2da81fdbd6a4df2efbf"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9934016
+project-id = 1618243

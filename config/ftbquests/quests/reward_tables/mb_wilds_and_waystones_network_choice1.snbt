@@ -1,0 +1,31 @@
+{
+	id: "15D97FB9ECE92E85"
+	loot_size: 1
+	order_index: 28
+	rewards: [
+		{
+			count: 2
+			id: "1B6912507C22016B"
+			item: {
+				count: 1
+				id: "waystones:waystone"
+			}
+		}
+		{
+			count: 4
+			id: "2B00596E979551B5"
+			item: {
+				count: 1
+				id: "waystones:warp_scroll"
+			}
+		}
+		{
+			count: 8
+			id: "294F4D9DFA114F36"
+			item: {
+				count: 1
+				id: "waystones:warp_stone"
+			}
+		}
+	]
+}

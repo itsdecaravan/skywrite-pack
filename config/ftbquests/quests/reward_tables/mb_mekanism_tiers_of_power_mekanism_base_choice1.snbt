@@ -1,0 +1,31 @@
+{
+	id: "598EDB8764096E04"
+	loot_size: 1
+	order_index: 2
+	rewards: [
+		{
+			count: 8
+			id: "6B46A70A4F7ED3B1"
+			item: {
+				count: 1
+				id: "mekanism:alloy_infused"
+			}
+		}
+		{
+			count: 4
+			id: "34BA372F385C4BAD"
+			item: {
+				count: 1
+				id: "mekanism:alloy_reinforced"
+			}
+		}
+		{
+			count: 8
+			id: "6FF9E473D1CAE42B"
+			item: {
+				count: 1
+				id: "mekanism:elite_mechanical_pipe"
+			}
+		}
+	]
+}

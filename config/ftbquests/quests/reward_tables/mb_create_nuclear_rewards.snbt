@@ -1,0 +1,104 @@
+{
+	id: "3D25ADAB963EFDD8"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			count: 4
+			id: "149DFCB04A5A11A3"
+			item: {
+				count: 1
+				id: "createnuclear:yellowcake"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "79C322BA2B38D769"
+			item: {
+				count: 1
+				id: "createnuclear:reactor_casing"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "1E688FDAD3F1497E"
+			item: {
+				count: 1
+				id: "createnuclear:reactor_cooler"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "38DA2B6E95ABB3F7"
+			item: {
+				count: 1
+				id: "createnuclear:reactor_controller"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "2938F2F45E8B9C39"
+			item: {
+				count: 1
+				id: "createnuclear:autunite"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "75816E52D20B26D4"
+			item: {
+				count: 1
+				id: "createnuclear:raw_uranium"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "4B3451DC482A81D7"
+			item: {
+				count: 1
+				id: "createnuclear:uranium_powder"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "50E420C5FBF936E3"
+			item: {
+				count: 1
+				id: "createnuclear:enriching_campfire"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "4390DF496137743F"
+			item: {
+				count: 1
+				id: "createnuclear:reactor_frame"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "1F82A27808F4E4F2"
+			item: {
+				count: 1
+				id: "createnuclear:reactor_core"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "7314B17A50F8C3D5"
+			item: {
+				count: 1
+				id: "createnuclear:uranium_rod"
+			}
+			weight: 2.0f
+		}
+		{ id: "1D1C1869DE0BC889", item: { count: 1, id: "createnuclear:reactor_fluid_input" } }
+	]
+}

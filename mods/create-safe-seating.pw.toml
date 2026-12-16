@@ -1,0 +1,13 @@
+name = "Create Safe Seating"
+filename = "create_safe_seating-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "5e27220d0553b5fca8c6a227e7420dc59033621c"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9148389
+project-id = 1584537

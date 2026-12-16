@@ -1,0 +1,31 @@
+{
+	id: "6F205AB0D3110C9F"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			count: 4
+			id: "56BEC56D92AB94A0"
+			item: {
+				count: 1
+				id: "ae2:logic_processor"
+			}
+		}
+		{
+			count: 8
+			id: "16EF68FE5672D1BE"
+			item: {
+				count: 1
+				id: "ae2:certus_quartz_crystal"
+			}
+		}
+		{
+			count: 2
+			id: "3DAA58A8BF14C289"
+			item: {
+				count: 1
+				id: "ae2:energy_cell"
+			}
+		}
+	]
+}

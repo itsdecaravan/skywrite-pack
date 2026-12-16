@@ -1,0 +1,31 @@
+{
+	id: "39B8C0B2F3F909F3"
+	loot_size: 1
+	order_index: 25
+	rewards: [
+		{
+			count: 4
+			id: "13705BD9AE5DA0D6"
+			item: {
+				count: 1
+				id: "mekanism:ingot_steel"
+			}
+		}
+		{
+			count: 2
+			id: "698C77F43323B81A"
+			item: {
+				count: 1
+				id: "mekanism:enrichment_chamber"
+			}
+		}
+		{
+			count: 8
+			id: "4D121C91DDC6D284"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+		}
+	]
+}

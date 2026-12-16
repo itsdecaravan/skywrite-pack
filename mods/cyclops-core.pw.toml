@@ -1,0 +1,13 @@
+name = "Cyclops Core"
+filename = "cyclopscore-1.21.1-neoforge-1.30.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "58e1e82d85f11d337856adb8e0228450bd19e53a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10274428
+project-id = 232758

@@ -1,0 +1,104 @@
+{
+	id: "7F8DC31E89D63BC5"
+	loot_size: 1
+	order_index: 13
+	rewards: [
+		{
+			count: 4
+			id: "63ED04FF027B5109"
+			item: {
+				count: 1
+				id: "bigreactors:graphite_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "16089044EFD0DF66"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorfuelrod"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "53A1865AAAAF11E9"
+			item: {
+				count: 1
+				id: "bigreactors:reprocessorcontroller"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "7B36F09D48298B70"
+			item: {
+				count: 1
+				id: "bigreactors:basic_turbinecontroller"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "6EEF171928C946A9"
+			item: {
+				count: 1
+				id: "bigreactors:yellorium_ingot"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "3F7D0C360F70CB83"
+			item: {
+				count: 1
+				id: "bigreactors:yellorite_ore"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "10159C68EA241321"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorcasing"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "33D74B485D461B24"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorcontrolrod"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "7AB71BEFCA0ED96F"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorcontroller"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "5DB3601C63DD399E"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorsolidaccessport"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "471D740939EA01E5"
+			item: {
+				count: 1
+				id: "bigreactors:basic_reactorpowertapfe_passive"
+			}
+			weight: 2.0f
+		}
+		{ id: "1CCF02B28DDB5966", item: { count: 1, id: "bigreactors:cyanite_ingot" } }
+	]
+}

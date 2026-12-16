@@ -1,0 +1,13 @@
+name = "[IV/MTS] Q.M.P [Qawsed Military pack]"
+filename = "Q.M.P NeoForge 1.21.1 Beta 0.0.4.91.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "43b4e89675c32a29e2b0e4eee7ca87d04e5c5c6e"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8780571
+project-id = 1273345

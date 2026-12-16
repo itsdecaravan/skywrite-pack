@@ -1,0 +1,338 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "mb_mystical_harvest"
+	group: "64C0C3AE7D679818"
+	icon: {
+		id: "mysticalagriculture:inferium_essence"
+	}
+	id: "55078F88BE792978"
+	images: [
+		{
+			alpha: 210
+			color: 8487232
+			height: 2.75d
+			id: "099B21934917A63A"
+			image: "#818140"
+			order: -5
+			rotation: 0.0d
+			width: 7.0d
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			alpha: 230
+			color: 2500118
+			height: 2.5d
+			id: "4B2EB2E8E69C27F4"
+			image: "#262616"
+			order: -4
+			rotation: 0.0d
+			width: 6.75d
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			alpha: 210
+			color: 8487232
+			height: 2.75d
+			id: "035533A7279672FD"
+			image: "#818140"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			alpha: 230
+			color: 2960666
+			height: 2.5d
+			id: "3CE5D848372DBB04"
+			image: "#2D2D1A"
+			order: -4
+			rotation: 0.0d
+			width: 4.75d
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			alpha: 210
+			color: 8487232
+			height: 2.75d
+			id: "044F56A5B185C4F4"
+			image: "#818140"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: -4.75d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 2500118
+			height: 2.5d
+			id: "3AA1E3DFEA57A86B"
+			image: "#262616"
+			order: -4
+			rotation: 0.0d
+			width: 4.75d
+			x: -4.75d
+			y: 0.5d
+		}
+		{
+			height: 4.0d
+			id: "1E5A60CA4FD4E718"
+			image: "item:mysticalagriculture:supremium_essence"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -4.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["46628E838DF061CA"]
+			hide_dependent_lines: true
+			id: "7E224C9EB602A56C"
+			min_width: 300
+			rewards: [
+				{
+					id: "4CED91BE00B21360"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "15DB4B053A6A36FD"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				count: 4L
+				id: "66A18EB0790684DE"
+				item: { count: 1, id: "mysticalagriculture:inferium_essence" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5761CE93F8BBA14E"
+				"3031E7ABD9E043AD"
+				"32D67D7193264AC4"
+			]
+			id: "61D40C7AE7AA31C3"
+			min_width: 300
+			rewards: [
+				{
+					id: "0FB3289D52635A5F"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "660ADD751455E825"
+					table_id: 3817090878690693267L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "5F3C1E627B7BC58F"
+					item: { count: 1, id: "mysticalagriculture:supremium_essence" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5116C3E90E748622"
+					item: { count: 1, id: "productivebees:configurable_honeycomb" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7E224C9EB602A56C"]
+			id: "5BCF47432EECAF25"
+			rewards: [
+				{
+					id: "2A0C5919E3709703"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+				{
+					id: "316DE4E9C70878D8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "64E2D0C8204308E8"
+				item: { count: 1, id: "mysticalagriculture:prudentium_essence" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5BCF47432EECAF25"]
+			id: "2C2DF8FA40C7D2A7"
+			rewards: [
+				{
+					id: "0C536F90FB773222"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+				{
+					id: "508C012D4FC4697F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "3DDACEE8FEEF1BA6"
+				item: { count: 1, id: "mysticalagriculture:tertium_essence" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2C2DF8FA40C7D2A7"]
+			hide_dependent_lines: true
+			id: "5761CE93F8BBA14E"
+			rewards: [
+				{
+					id: "23660C477C8885E1"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "4A954A5DE995E41C"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "30939B36E55E78F6"
+				item: { count: 1, id: "mysticalagriculture:imperium_essence" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E224C9EB602A56C"]
+			id: "688D3DADBE50BA8D"
+			min_width: 300
+			rewards: [
+				{
+					id: "33F9115716F6E928"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+				{
+					id: "51EDB4D913AFB2D2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "539FE7B455C1D902"
+				item: { count: 1, id: "productivebees:advanced_oak_beehive" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["688D3DADBE50BA8D"]
+			hide_dependent_lines: true
+			id: "3031E7ABD9E043AD"
+			rewards: [
+				{
+					id: "3EEFC1E0E5A22779"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "25126926C5224364"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "5783A7DA219E8505"
+				item: { count: 1, id: "productivebees:centrifuge" }
+				type: "item"
+			}]
+			x: -6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7E224C9EB602A56C"]
+			id: "6DF0CE79389935B4"
+			rewards: [
+				{
+					id: "3A7EBE2E7EA84D55"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+				{
+					id: "7474140304C69896"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "17EB0091BA483F5E"
+				item: { count: 1, id: "farmersdelight:cooking_pot" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6DF0CE79389935B4"]
+			hide_dependent_lines: true
+			id: "32D67D7193264AC4"
+			rewards: [
+				{
+					id: "32E1CA07EE1E2112"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "0FB27FCCA21375BA"
+					table_id: 1288871973092512506L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "2ADFE58C9FCF3919"
+				item: { count: 1, id: "cookingforblockheads:cooking_table" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+	]
+}

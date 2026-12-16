@@ -1,0 +1,13 @@
+name = "Drive-By-Sable"
+filename = "drivebysable-r2.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d99811af6af84442f24e0ca4ebd758859078741a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9521524
+project-id = 1576519

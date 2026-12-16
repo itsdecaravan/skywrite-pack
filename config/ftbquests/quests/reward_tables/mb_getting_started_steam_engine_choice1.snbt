@@ -1,0 +1,31 @@
+{
+	id: "30764689D36A430D"
+	loot_size: 1
+	order_index: 7
+	rewards: [
+		{
+			count: 8
+			id: "77710518DAAAB8F7"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+		}
+		{
+			count: 4
+			id: "12591BB27DE4FE50"
+			item: {
+				count: 1
+				id: "create:cogwheel"
+			}
+		}
+		{
+			count: 4
+			id: "080FED55729F2A6A"
+			item: {
+				count: 1
+				id: "create:brass_ingot"
+			}
+		}
+	]
+}

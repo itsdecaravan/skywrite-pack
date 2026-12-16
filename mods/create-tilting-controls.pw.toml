@@ -1,0 +1,13 @@
+name = "Create: Tilting Controls"
+filename = "create_tilting_control-0.9.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "089be051074098cfeded4dbb1940e2f569c7627f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9103696
+project-id = 1604384

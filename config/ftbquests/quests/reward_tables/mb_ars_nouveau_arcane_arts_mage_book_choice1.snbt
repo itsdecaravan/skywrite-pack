@@ -1,0 +1,31 @@
+{
+	id: "0C4772A7214B048B"
+	loot_size: 1
+	order_index: 16
+	rewards: [
+		{
+			count: 4
+			id: "24B489ABFBE20544"
+			item: {
+				count: 1
+				id: "ars_nouveau:blank_glyph"
+			}
+		}
+		{
+			count: 8
+			id: "313522F5ABC0A42A"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+		}
+		{
+			count: 2
+			id: "4E88FD6F63E89305"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_jar"
+			}
+		}
+	]
+}

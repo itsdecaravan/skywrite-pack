@@ -1,0 +1,13 @@
+name = "Create: Easy Stock Ticker"
+filename = "create_ez_stock_ticker-1.1.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d6430c19c156096a7c03537d5e4c48c6384f4eff"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8809391
+project-id = 1340326

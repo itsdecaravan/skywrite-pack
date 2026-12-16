@@ -1,0 +1,51 @@
+{
+	id: "531AC193E3D7D338"
+	loot_size: 1
+	order_index: 21
+	rewards: [
+		{
+			count: 4
+			id: "0E7B8F6CE2ECF12C"
+			item: {
+				count: 1
+				id: "cataclysm:ignitium_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "288B7B6DC80EB101"
+			item: {
+				count: 1
+				id: "cataclysm:netherite_monstrosity_spawn_egg"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "32436982D7CD9A6C"
+			item: {
+				count: 1
+				id: "cataclysm:the_baby_leviathan_bucket"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "39476A3FB5122EE1"
+			item: {
+				count: 1
+				id: "cataclysm:ender_guardian_spawn_egg"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "09C5898609E160D0"
+			item: {
+				count: 1
+				id: "cataclysm:cursed_eye"
+			}
+			weight: 2.0f
+		}
+	]
+}

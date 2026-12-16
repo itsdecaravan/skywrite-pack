@@ -1,0 +1,104 @@
+{
+	id: "28594EF47273CDFC"
+	loot_size: 1
+	order_index: 6
+	rewards: [
+		{
+			count: 4
+			id: "45BEC013DE4A7B29"
+			item: {
+				count: 1
+				id: "create:water_wheel"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "4DD5B719B2BB2A4D"
+			item: {
+				count: 1
+				id: "create:mechanical_press"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "621A6F63027B6C72"
+			item: {
+				count: 1
+				id: "create:brass_casing"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "23DF85854371AFE7"
+			item: {
+				count: 1
+				id: "create:wrench"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "3A70806161316EE0"
+			item: {
+				count: 1
+				id: "create:andesite_alloy"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "19CAA9291DD5A4E3"
+			item: {
+				count: 1
+				id: "create:stressometer"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "7289371BE33B1F00"
+			item: {
+				count: 1
+				id: "create:encased_fan"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "54BFE824975A6628"
+			item: {
+				count: 1
+				id: "minecraft:andesite"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "402C1AD3A9475E98"
+			item: {
+				count: 1
+				id: "create:shaft"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "3F6851C0DCE284BE"
+			item: {
+				count: 1
+				id: "create:andesite_casing"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "2CA8FAFEA2CFDF27"
+			item: {
+				count: 1
+				id: "minecraft:iron_nugget"
+			}
+			weight: 2.0f
+		}
+		{ id: "1195E04CA52FAC8E", item: { count: 1, id: "create:cogwheel" } }
+	]
+}

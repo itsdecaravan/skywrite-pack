@@ -1,0 +1,24 @@
+{
+	id: "23AD52765FB282F7"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{ id: "28BE9FC865E31E45", item: { count: 1, id: "minecraft:iron_pickaxe" } }
+		{
+			count: 8
+			id: "196BAE6D8138ACE3"
+			item: {
+				count: 1
+				id: "minecraft:coal"
+			}
+		}
+		{
+			count: 2
+			id: "09885C9FEC45A6B9"
+			item: {
+				count: 1
+				id: "minecraft:bread"
+			}
+		}
+	]
+}

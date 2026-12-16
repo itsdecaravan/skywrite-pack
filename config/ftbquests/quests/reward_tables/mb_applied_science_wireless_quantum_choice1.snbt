@@ -1,0 +1,31 @@
+{
+	id: "28083C18A7196C1B"
+	loot_size: 1
+	order_index: 9
+	rewards: [
+		{
+			count: 4
+			id: "06F87E12E1A58A88"
+			item: {
+				count: 1
+				id: "advanced_ae:quantum_alloy"
+			}
+		}
+		{
+			count: 8
+			id: "2110D5E07115B03D"
+			item: {
+				count: 1
+				id: "ae2:logic_processor"
+			}
+		}
+		{
+			count: 2
+			id: "34754FA5EC161658"
+			item: {
+				count: 1
+				id: "ae2:energy_cell"
+			}
+		}
+	]
+}

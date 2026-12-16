@@ -1,0 +1,13 @@
+name = "Create: Realistic Tree Cutter"
+filename = "Create-Realistic-Tree-Cutter-1.1.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "637e4f0ba89d6372c7d632899c695f6ed0789dfe"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9663965
+project-id = 1802504

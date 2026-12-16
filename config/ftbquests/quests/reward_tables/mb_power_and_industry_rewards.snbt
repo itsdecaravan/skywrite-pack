@@ -1,0 +1,70 @@
+{
+	id: "6983CE851A08CE90"
+	loot_size: 1
+	order_index: 24
+	rewards: [
+		{
+			count: 4
+			id: "2CDC78236E1AF8FD"
+			item: {
+				count: 1
+				id: "mekanismgenerators:solar_generator"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "47E7D1D707B49B0C"
+			item: {
+				count: 1
+				id: "mekanism:metallurgic_infuser"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "190512F39D9D153B"
+			item: {
+				count: 1
+				id: "create:crushing_wheel"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "0D016A515A287F41"
+			item: {
+				count: 1
+				id: "mekanismgenerators:heat_generator"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "55EAAF8318CC3E0B"
+			item: {
+				count: 1
+				id: "mekanismgenerators:wind_generator"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "270DB8C7122A07B9"
+			item: {
+				count: 1
+				id: "create:mechanical_crafter"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "0075CAC910BF6347"
+			item: {
+				count: 1
+				id: "mekanism:enrichment_chamber"
+			}
+			weight: 3.0f
+		}
+		{ id: "5D0A6805718F98E9", item: { count: 1, id: "mekanism:ingot_steel" } }
+	]
+}

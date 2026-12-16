@@ -1,0 +1,31 @@
+{
+	id: "7121F39F524ED665"
+	loot_size: 1
+	order_index: 1
+	rewards: [
+		{
+			count: 8
+			id: "6189217AD7AD749F"
+			item: {
+				count: 1
+				id: "mekanismgenerators:hohlraum"
+			}
+		}
+		{
+			count: 2
+			id: "2E91BBA4CAA941BB"
+			item: {
+				count: 1
+				id: "mekanismgenerators:laser_focus_matrix"
+			}
+		}
+		{
+			count: 4
+			id: "15C2670FF18F0B4B"
+			item: {
+				count: 1
+				id: "mekanism:pellet_polonium"
+			}
+		}
+	]
+}

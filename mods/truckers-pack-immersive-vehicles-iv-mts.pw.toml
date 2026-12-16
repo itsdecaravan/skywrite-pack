@@ -1,0 +1,13 @@
+name = "Truckers Pack [Immersive Vehicles/IV/MTS]"
+filename = "TruckPack_0.5-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "42255f7284b60bf7487fa94b9b6d38a028601d71"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8682646
+project-id = 1659146

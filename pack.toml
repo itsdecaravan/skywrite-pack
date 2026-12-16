@@ -1,0 +1,12 @@
+name = "SkyWrite"
+version = "4.2"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "d05d6dfe748e6d74678a0950825685544a51dbe5c7a18d5604d4b4dc02244cf0"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.265"

@@ -1,0 +1,13 @@
+name = "Create: Eat Andesite"
+filename = "eatandesite-neoforge-1.21.1-1.1.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "0cc6caef72d07b4d31526c8c8ba585fe0f409727"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9711728
+project-id = 1622615

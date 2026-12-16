@@ -1,0 +1,323 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mb_beyond_the_world"
+	group: "31A2EB16EE709720"
+	icon: {
+		id: "ad_astra:nasa_workbench"
+	}
+	id: "4CB74BF12DA3461D"
+	images: [
+		{
+			alpha: 210
+			color: 10450207
+			height: 2.75d
+			id: "78A066BEC965D3B0"
+			image: "#9F751F"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: 4.75d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 2958094
+			height: 2.5d
+			id: "785529B44C2EE625"
+			image: "#2D230E"
+			order: -4
+			rotation: 0.0d
+			width: 4.75d
+			x: 4.75d
+			y: 0.5d
+		}
+		{
+			alpha: 210
+			color: 10450207
+			height: 2.75d
+			id: "0FED24705364C915"
+			image: "#9F751F"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 3483920
+			height: 2.5d
+			id: "64C7B48C242CB9A1"
+			image: "#352910"
+			order: -4
+			rotation: 0.0d
+			width: 4.75d
+			x: 10.0d
+			y: 0.5d
+		}
+		{
+			alpha: 210
+			color: 10450207
+			height: 2.75d
+			id: "6C456D6C75EA6262"
+			image: "#9F751F"
+			order: -5
+			rotation: 0.0d
+			width: 5.0d
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 2958094
+			height: 2.5d
+			id: "1C7FEA8CDE9C521A"
+			image: "#2D230E"
+			order: -4
+			rotation: 0.0d
+			width: 4.75d
+			x: 15.5d
+			y: 0.5d
+		}
+		{
+			height: 4.0d
+			id: "7D2203916A240E17"
+			image: "item:ad_astra:tier_1_rocket"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5DD85DFCF9691F5B"]
+			id: "774FE8475F274B84"
+			rewards: [
+				{
+					id: "7667CC6C94B23C6E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4506F71623B285F2"
+					table_id: 720480558279491288L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "646267DD356FB1D9"
+				item: { count: 1, id: "ad_astra:nasa_workbench" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"6018C66D7C7B9E42"
+				"472756F43723B1E1"
+			]
+			hide_dependency_lines: true
+			id: "4592156D4B4847F5"
+			min_width: 300
+			rewards: [
+				{
+					id: "50F4AB2A8986636D"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+				{
+					id: "2153C182539BEBEF"
+					table_id: 3626373764957892554L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			size: 2.5d
+			tasks: [{
+				id: "617435471B4BAF46"
+				item: { count: 1, id: "ad_astra:tier_2_rocket" }
+				type: "item"
+			}]
+			x: 20.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["774FE8475F274B84"]
+			id: "2A321F982043986F"
+			min_width: 300
+			rewards: [
+				{
+					id: "787C345483D3C7C1"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "3A3255C40360D191"
+					table_id: 720480558279491288L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "039AAB099C814CF9"
+					item: { count: 1, id: "ad_astra:space_helmet" }
+					type: "item"
+				}
+				{
+					id: "2015A566FD8E18AB"
+					item: { count: 1, id: "ad_astra:space_suit" }
+					type: "item"
+				}
+				{
+					id: "4712AB0297A05EE4"
+					item: { count: 1, id: "ad_astra:space_pants" }
+					type: "item"
+				}
+				{
+					id: "6EEF8A6719071831"
+					item: { count: 1, id: "ad_astra:space_boots" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["2A321F982043986F"]
+			hide_dependent_lines: true
+			id: "4AF97A9D0A5A095A"
+			min_width: 300
+			rewards: [
+				{
+					id: "5E128B934F460CB4"
+					table_id: 720480558279491288L
+					type: "random"
+				}
+				{
+					id: "5CA4D764729EAC61"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "23BCC2564C1E635E"
+				item: { count: 1, id: "ad_astra:oxygen_loader" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["774FE8475F274B84"]
+			hide_dependency_lines: true
+			id: "05F091B8C30662B7"
+			rewards: [
+				{
+					id: "455B7A64FEE587B6"
+					table_id: 720480558279491288L
+					type: "random"
+				}
+				{
+					id: "27B46B274844BE1D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "76AB30155BF29C17"
+				item: { count: 1, id: "ad_astra:rocket_fin" }
+				type: "item"
+			}]
+			x: 8.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"05F091B8C30662B7"
+				"4AF97A9D0A5A095A"
+			]
+			id: "0E8A5D6F909F89E8"
+			rewards: [
+				{
+					id: "64A5992DF670A6B0"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "55210540C442D99D"
+					table_id: 720480558279491288L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "1BABA3C4C79AE578"
+				item: { count: 1, id: "ad_astra:tier_1_rocket" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0E8A5D6F909F89E8"]
+			id: "472756F43723B1E1"
+			rewards: [
+				{
+					id: "77BBAFAD044FFAB2"
+					table_id: 720480558279491288L
+					type: "random"
+				}
+				{
+					id: "53D0762E74879273"
+					type: "xp"
+					xp: 150
+				}
+			]
+			tasks: [{
+				id: "204B7BD6F8CC1F5C"
+				item: { count: 1, id: "ad_astra:moon_desh_ore" }
+				type: "item"
+			}]
+			x: 14.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["472756F43723B1E1"]
+			id: "6018C66D7C7B9E42"
+			rewards: [
+				{
+					id: "4E35F9DF2C030F7E"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "361D86B46F5CD781"
+					table_id: 720480558279491288L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "2CB944F552EA19F8"
+				item: { count: 1, id: "ad_astra:desh_ingot" }
+				type: "item"
+			}]
+			x: 16.5d
+			y: 0.5d
+		}
+	]
+}

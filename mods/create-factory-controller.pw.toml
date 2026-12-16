@@ -1,0 +1,13 @@
+name = "Create: Factory Controller"
+filename = "createfactorycontroller-1.2.4-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "e81fddc52008f72734d09c3eabc96018978d1a79"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9696527
+project-id = 1573767

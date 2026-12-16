@@ -1,0 +1,13 @@
+name = "create: creative assembly"
+filename = "Cca-2.3.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "ef5400da147febf14d86d0886d554622403f0d95"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9023407
+project-id = 1531478

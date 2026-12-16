@@ -1,0 +1,61 @@
+{
+	id: "327C1DDE745AB0EE"
+	loot_size: 1
+	order_index: 17
+	rewards: [
+		{
+			count: 4
+			id: "0BA0E8BC8E0D3EF3"
+			item: {
+				count: 1
+				id: "ars_nouveau:wand"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "1F81273FED66CA02"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_jar"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "2DAAFD63B21A6236"
+			item: {
+				count: 1
+				id: "ars_nouveau:agronomic_sourcelink"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "18F32DC2D48B6381"
+			item: {
+				count: 1
+				id: "ars_nouveau:novice_spell_book"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "46CE4A9DE959BB4A"
+			item: {
+				count: 1
+				id: "ars_nouveau:imbuement_chamber"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "03CFC97086AC54F5"
+			item: {
+				count: 1
+				id: "ars_nouveau:source_gem"
+			}
+			weight: 3.0f
+		}
+		{ id: "4F345E1087181A9C", item: { count: 1, id: "ars_nouveau:arcane_pedestal" } }
+	]
+}

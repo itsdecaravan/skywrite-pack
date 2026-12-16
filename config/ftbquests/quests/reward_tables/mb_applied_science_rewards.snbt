@@ -1,0 +1,104 @@
+{
+	id: "6140E34916B15892"
+	loot_size: 1
+	order_index: 8
+	rewards: [
+		{
+			count: 4
+			id: "18AF4993B2278B60"
+			item: {
+				count: 1
+				id: "ae2:meteorite_compass"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "096E0820B2B57430"
+			item: {
+				count: 1
+				id: "ae2:inscriber"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "72EE8DC300E52505"
+			item: {
+				count: 1
+				id: "ae2:pattern_provider"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "2EF2C72E17EE4CA6"
+			item: {
+				count: 1
+				id: "ae2:crafting_accelerator"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "3144F20A7A04CE5E"
+			item: {
+				count: 1
+				id: "ae2:quantum_ring"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "4A460CDDAF1A8DE5"
+			item: {
+				count: 1
+				id: "advanced_ae:quantum_processor"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "571EACFE0E29BE42"
+			item: {
+				count: 1
+				id: "ae2:wireless_crafting_terminal"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "506D7A51DC0D9E71"
+			item: {
+				count: 1
+				id: "ae2:certus_quartz_crystal"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "36FB9EAB5DD1BE29"
+			item: {
+				count: 1
+				id: "ae2:charged_certus_quartz_crystal"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "38E4334B5B378B3F"
+			item: {
+				count: 1
+				id: "ae2:charger"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "50447B29F51F2744"
+			item: {
+				count: 1
+				id: "ae2:logic_processor_press"
+			}
+			weight: 2.0f
+		}
+		{ id: "232ED4AFF8B9DECF", item: { count: 1, id: "ae2:silicon_press" } }
+	]
+}

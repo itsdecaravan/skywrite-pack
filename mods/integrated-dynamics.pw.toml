@@ -1,0 +1,13 @@
+name = "Integrated Dynamics"
+filename = "integrateddynamics-1.21.1-neoforge-1.39.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "57502ad0e612948eb9f106a80fe2e2af0e363479"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10275067
+project-id = 236307

@@ -1,0 +1,23 @@
+{
+  "e836f939-bea9-4034-9e18-1c8c806f2934|minecraft:overworld|858,66,-865": {
+    "centerX": 851.5914975404739,
+    "centerZ": -848.1201071739197,
+    "halfSpan": 15.325483,
+    "rotationDeg": 0.0,
+    "lockedToSublevel": false
+  },
+  "e836f939-bea9-4034-9e18-1c8c806f2934|minecraft:overworld|690,67,-785": {
+    "centerX": 747.4589200019836,
+    "centerZ": -774.7761888504028,
+    "halfSpan": 210.47234,
+    "rotationDeg": 0.0,
+    "lockedToSublevel": false
+  },
+  "e836f939-bea9-4034-9e18-1c8c806f2934|minecraft:overworld|-688,64,-447": {
+    "centerX": -783.3901476860046,
+    "centerZ": -380.56336027383804,
+    "halfSpan": 247.61423,
+    "rotationDeg": 0.0,
+    "lockedToSublevel": false
+  }
+}

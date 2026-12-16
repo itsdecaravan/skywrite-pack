@@ -1,0 +1,576 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "mb_extreme_reactors"
+	group: "6ECA6B1BA8122F2D"
+	icon: {
+		id: "bigreactors:yellorium_ingot"
+	}
+	id: "1D581EA88FF97049"
+	images: [
+		{
+			alpha: 210
+			color: 4227457
+			height: 2.5d
+			id: "45309570280BB0B4"
+			image: "#408181"
+			order: -5
+			rotation: 0.0d
+			width: 4.5d
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			alpha: 230
+			color: 1451558
+			height: 2.25d
+			id: "0108592E56713B11"
+			image: "#162626"
+			order: -4
+			rotation: 0.0d
+			width: 4.25d
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			alpha: 210
+			color: 4227457
+			height: 3.0d
+			id: "7C5B20AA831933D0"
+			image: "#408181"
+			order: -5
+			rotation: 0.0d
+			width: 17.25d
+			x: 8.25d
+			y: 4.0d
+		}
+		{
+			alpha: 230
+			color: 1715501
+			height: 2.75d
+			id: "1561202F65884751"
+			image: "#1A2D2D"
+			order: -4
+			rotation: 0.0d
+			width: 17.0d
+			x: 8.25d
+			y: 4.0d
+		}
+		{
+			alpha: 210
+			color: 4227457
+			height: 3.0d
+			id: "57DB42A769587586"
+			image: "#408181"
+			order: -5
+			rotation: 0.0d
+			width: 5.25d
+			x: 19.75d
+			y: 4.0d
+		}
+		{
+			alpha: 230
+			color: 1451558
+			height: 2.75d
+			id: "075B2AF6A069073C"
+			image: "#162626"
+			order: -4
+			rotation: 0.0d
+			width: 5.0d
+			x: 19.75d
+			y: 4.0d
+		}
+		{
+			alpha: 210
+			color: 4227457
+			height: 3.0d
+			id: "7E7D23304755E5CD"
+			image: "#408181"
+			order: -5
+			rotation: 0.0d
+			width: 10.0d
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			alpha: 230
+			color: 1715501
+			height: 2.75d
+			id: "513D703662C3C852"
+			image: "#1A2D2D"
+			order: -4
+			rotation: 0.0d
+			width: 9.75d
+			x: 4.5d
+			y: 7.5d
+		}
+		{
+			height: 4.0d
+			id: "0D5AD1393BBD4809"
+			image: "item:bigreactors:basic_reactorcasing"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["435E0AC457EB6951"]
+			id: "3ECA2B06AB79694C"
+			min_width: 300
+			rewards: [
+				{
+					id: "1E91E4CE28B35B1D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7CAB42C89BA76669"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				count: 8L
+				id: "50A00A54654242FE"
+				item: { count: 1, id: "bigreactors:yellorium_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5519A0F179C5D324"
+				"7AB4209486914E87"
+			]
+			hide_dependency_lines: true
+			id: "163C0337E3928FBB"
+			min_width: 300
+			rewards: [
+				{
+					id: "5CB8C311C7B7666E"
+					type: "xp_levels"
+					xp_levels: 12
+				}
+				{
+					id: "67A1925D8F28A837"
+					table_id: 6306210376236814445L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "67ECEF2C982369CD"
+					item: { count: 1, id: "bigreactors:basic_turbinecontroller" }
+					type: "item"
+				}
+				{
+					id: "167226F91FC89D55"
+					item: { count: 1, id: "bigreactors:reprocessorcontroller" }
+					type: "item"
+				}
+			]
+			x: 11.5d
+			y: 7.0d
+		}
+		{
+			dependencies: ["3ECA2B06AB79694C"]
+			id: "2EA137F9C6DBA898"
+			rewards: [
+				{
+					id: "5A920B63509D62CF"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "127C924CB6CD63CC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "2433EEEC4CA6CDDD"
+				item: { count: 1, id: "bigreactors:yellorite_ore" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2EA137F9C6DBA898"]
+			id: "08D7764031DDA350"
+			rewards: [
+				{
+					id: "28D4C9472BF23718"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "360D6EF142DB3D43"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "67A312D66123EA64"
+				item: { count: 1, id: "bigreactors:graphite_ingot" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3ECA2B06AB79694C"]
+			id: "19D13EA247F144FF"
+			min_width: 300
+			rewards: [
+				{
+					id: "6DC10AAD6776C925"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "5492E23C784D3810"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "331947FBA29A761F"
+				item: { count: 1, id: "bigreactors:basic_reactorcasing" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["19D13EA247F144FF"]
+			id: "23DB9CD47EC6F7CC"
+			min_width: 300
+			rewards: [
+				{
+					id: "31D42060B1992BDC"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "7FDB3506A3BB58AF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "10E98749CC8029FF"
+				item: { count: 1, id: "bigreactors:basic_reactorfuelrod" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["23DB9CD47EC6F7CC"]
+			id: "333C40036514B7B3"
+			rewards: [
+				{
+					id: "35964A84EF5DCE62"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "2BFDA98294A7CCAA"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "1CFFD7C79AFC7278"
+				item: { count: 1, id: "bigreactors:basic_reactorcontrolrod" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["333C40036514B7B3"]
+			id: "01178523589F6C7F"
+			min_width: 300
+			rewards: [
+				{
+					id: "541588550CFA6E6C"
+					type: "xp_levels"
+					xp_levels: 4
+				}
+				{
+					id: "3219D4612AF40B46"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "2BE7F1C42BC89D1B"
+				item: { count: 1, id: "bigreactors:basic_reactorcontroller" }
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["01178523589F6C7F"]
+			id: "365E768F3A419CF7"
+			min_width: 300
+			rewards: [
+				{
+					id: "0BDE2B4AEAEAA0FC"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "7D8A9B24B0925E99"
+					type: "xp"
+					xp: 175
+				}
+			]
+			tasks: [
+				{
+					id: "43AB6F7309417048"
+					item: { count: 1, id: "bigreactors:basic_reactorsolidaccessport" }
+					type: "item"
+				}
+				{
+					id: "58C38D0BA60570C6"
+					item: { count: 1, id: "bigreactors:basic_reactorpowertapfe_passive" }
+					type: "item"
+				}
+			]
+			x: 10.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["365E768F3A419CF7"]
+			id: "6F5B5605120EC1BB"
+			min_width: 300
+			rewards: [{
+				id: "7858A55ED1A0DA7A"
+				type: "xp_levels"
+				xp_levels: 8
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 16L
+				id: "0390F7D8684C2CFA"
+				item: { count: 1, id: "bigreactors:yellorium_ingot" }
+				type: "item"
+			}]
+			x: 13.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F5B5605120EC1BB"]
+			id: "73C66C87E6EED731"
+			rewards: [
+				{
+					id: "3FF9784DA7FE5879"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "1763A4099C2AE639"
+					type: "xp"
+					xp: 225
+				}
+			]
+			tasks: [{
+				id: "5CC5DFABDC35C7FC"
+				item: { count: 1, id: "bigreactors:cyanite_ingot" }
+				type: "item"
+			}]
+			x: 15.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["73C66C87E6EED731"]
+			id: "7AB4209486914E87"
+			min_width: 300
+			rewards: [
+				{
+					id: "3914BA613CDD0A07"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "1B505370AE193638"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 4L
+				id: "3E197B035A75E95B"
+				item: { count: 1, id: "bigreactors:reprocessorcasing" }
+				type: "item"
+			}]
+			x: 18.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["7AB4209486914E87"]
+			id: "67A069D52E1CA589"
+			min_width: 300
+			rewards: [
+				{
+					id: "4193CF6D4B7F6911"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "5031193B087C2A57"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "60358C4C824E9A34"
+				item: { count: 1, id: "bigreactors:blutonium_ingot" }
+				type: "item"
+			}]
+			x: 21.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6F5B5605120EC1BB"]
+			hide_dependency_lines: true
+			id: "648555FEB6E5FDF5"
+			rewards: [
+				{
+					id: "5A102E24549E3214"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "212E610902984C4F"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 8L
+				id: "6E8769017580DE52"
+				item: { count: 1, id: "bigreactors:basic_turbinecasing" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["648555FEB6E5FDF5"]
+			id: "675997773171703A"
+			min_width: 300
+			rewards: [
+				{
+					id: "6841B9F4943E2794"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "61AD0FC3E8EA358F"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [
+				{
+					count: 4L
+					id: "35085DF000E1EB1A"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorblade" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "053386AB96E7DF0A"
+					item: { count: 1, id: "bigreactors:basic_turbinerotorshaft" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["675997773171703A"]
+			id: "7EC4374B06EE0E5F"
+			rewards: [
+				{
+					id: "300775534985CCD3"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+				{
+					id: "143AC0840625786A"
+					type: "xp"
+					xp: 250
+				}
+			]
+			tasks: [{
+				id: "164169485EDBC7E6"
+				item: { count: 1, id: "bigreactors:basic_turbinerotorbearing" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 7.5d
+		}
+		{
+			dependencies: ["7EC4374B06EE0E5F"]
+			id: "5519A0F179C5D324"
+			min_width: 300
+			rewards: [
+				{
+					id: "3A1379BEEEF12F89"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+				{
+					id: "3645664D97389922"
+					table_id: 9191216950462004165L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "2353C96472EF8BF8"
+					item: { count: 1, id: "bigreactors:basic_turbinecontroller" }
+					type: "item"
+				}
+				{
+					id: "498C24122BC8E7C4"
+					item: { count: 1, id: "bigreactors:basic_turbinefluidport_forge_passive" }
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 7.5d
+		}
+	]
+}

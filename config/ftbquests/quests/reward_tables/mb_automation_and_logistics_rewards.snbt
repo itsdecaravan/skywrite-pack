@@ -1,0 +1,107 @@
+{
+	id: "483D3F58178C6F14"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{
+			count: 4
+			id: "06EB41EDE9978DB9"
+			item: {
+				count: 1
+				id: "create:mechanical_arm"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "38ECA164BE6E4D19"
+			item: {
+				count: 1
+				id: "functionalstorage:oak_4"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "52021B5703A0E9A4"
+			item: {
+				count: 1
+				id: "create:track"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 4
+			id: "3C086AC767862F6C"
+			item: {
+				count: 1
+				id: "create:belt_connector"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "773DEEB0A3AEA571"
+			item: {
+				components: {
+					"ftbquests:missing_item": "create:package"
+				}
+				count: 1
+				id: "ftbquests:missing_item"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "7285EA7893E67250"
+			item: {
+				count: 1
+				id: "create:chute"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "4428E1BE4DA87FC7"
+			item: {
+				count: 1
+				id: "create:smart_chute"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "40D79736A1B786B7"
+			item: {
+				count: 1
+				id: "functionalstorage:compacting_drawer"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "6EA5473F9C30E104"
+			item: {
+				count: 1
+				id: "create:track_station"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "5D8393B6B4D8DAE6"
+			item: {
+				count: 1
+				id: "create:andesite_funnel"
+			}
+			weight: 3.0f
+		}
+		{
+			id: "66C987A0A9FF9D3F"
+			item: {
+				count: 1
+				id: "create:depot"
+			}
+			weight: 2.0f
+		}
+		{ id: "7588FBA245997F7C", item: { count: 1, id: "create:packager" } }
+	]
+}

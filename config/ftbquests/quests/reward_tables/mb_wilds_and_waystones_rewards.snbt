@@ -1,0 +1,61 @@
+{
+	id: "4CACAFAEE8D12DE2"
+	loot_size: 1
+	order_index: 29
+	rewards: [
+		{
+			count: 4
+			id: "0A4198254049C15B"
+			item: {
+				count: 1
+				id: "biomesoplenty:bop_icon"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "7AFFF80E43BBE92F"
+			item: {
+				count: 1
+				id: "waystones:waystone"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "474803E8DA985B9F"
+			item: {
+				count: 1
+				id: "naturescompass:naturescompass"
+			}
+			weight: 7.0f
+		}
+		{
+			count: 2
+			id: "15BD6A863A33E3E1"
+			item: {
+				count: 1
+				id: "biomesoplenty:jacaranda_boat"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "6349B139315894ED"
+			item: {
+				count: 1
+				id: "biomesoplenty:redwood_boat"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "16C3EBFCFE968B70"
+			item: {
+				count: 1
+				id: "waystones:warp_stone"
+			}
+			weight: 3.0f
+		}
+		{ id: "5D7740FF57F96607", item: { count: 1, id: "waystones:warp_scroll" } }
+	]
+}

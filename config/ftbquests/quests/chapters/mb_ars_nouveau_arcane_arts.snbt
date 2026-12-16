@@ -1,0 +1,339 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "mb_ars_nouveau_arcane_arts"
+	group: "1463DB017AD16CD2"
+	icon: {
+		id: "ars_nouveau:novice_spell_book"
+	}
+	id: "5D6A35145272D748"
+	images: [
+		{
+			alpha: 210
+			color: 8470657
+			height: 4.25d
+			id: "562AE95EF2770593"
+			image: "#814081"
+			order: -5
+			rotation: 0.0d
+			width: 2.25d
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			alpha: 230
+			color: 2496038
+			height: 4.0d
+			id: "73AE3DD753938F1A"
+			image: "#261626"
+			order: -4
+			rotation: 0.0d
+			width: 2.0d
+			x: -4.0d
+			y: 1.5d
+		}
+		{
+			alpha: 210
+			color: 8470657
+			height: 9.25d
+			id: "0DA5053DD3CDA8D3"
+			image: "#814081"
+			order: -5
+			rotation: 0.0d
+			width: 2.75d
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			alpha: 230
+			color: 2955821
+			height: 9.0d
+			id: "2623D6EFEA85C589"
+			image: "#2D1A2D"
+			order: -4
+			rotation: 0.0d
+			width: 2.5d
+			x: -1.0d
+			y: 4.0d
+		}
+		{
+			alpha: 210
+			color: 8470657
+			height: 5.0d
+			id: "00B8D5F0C0D78444"
+			image: "#814081"
+			order: -5
+			rotation: 0.0d
+			width: 4.5d
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			alpha: 230
+			color: 2496038
+			height: 4.75d
+			id: "26A9AA22E7CA32D3"
+			image: "#261626"
+			order: -4
+			rotation: 0.0d
+			width: 4.25d
+			x: 3.0d
+			y: 1.75d
+		}
+		{
+			height: 1.5d
+			id: "0C956B27510B29D6"
+			image: "item:ars_nouveau:wand"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			height: 1.5d
+			id: "58682162835B653B"
+			image: "item:ars_nouveau:source_jar"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: -1.0d
+			y: 0.5d
+		}
+		{
+			height: 1.5d
+			id: "58986C06F0ADA2F0"
+			image: "item:ars_nouveau:agronomic_sourcelink"
+			order: -1
+			rotation: 0.0d
+			width: 1.5d
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			height: 4.0d
+			id: "7E47275DFB57A5DD"
+			image: "item:ars_nouveau:apprentice_spell_book"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -6.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["46628E838DF061CA"]
+			hide_dependent_lines: true
+			id: "6A96E396A4CB3573"
+			min_width: 300
+			rewards: [
+				{
+					id: "1D6A29E4880CCB8D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6122E5D30008A9DE"
+					table_id: 3637815440280563950L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "67A6B8B10408DDDE"
+				item: { count: 1, id: "ars_nouveau:novice_spell_book" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"2DC65F9F669992F0"
+				"56695083ABF6E8F7"
+			]
+			id: "3257D1BEE8BF46C5"
+			min_width: 300
+			rewards: [
+				{
+					id: "2AC82C8AC06D89CA"
+					type: "xp_levels"
+					xp_levels: 8
+				}
+				{
+					id: "511F878CA73BEF1B"
+					table_id: 884801913945261195L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "32965A3FEBAE9493"
+					item: { count: 1, id: "ars_nouveau:apprentice_spell_book" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5DE63849E2FA0433"
+					item: { count: 1, id: "ars_nouveau:blank_glyph" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["6A96E396A4CB3573"]
+			id: "10BAEE4E3308FADA"
+			rewards: [
+				{
+					id: "2835A07403517D48"
+					table_id: 3637815440280563950L
+					type: "random"
+				}
+				{
+					id: "2DD2F3CF70D5A712"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "533838AA7047300B"
+				item: { count: 1, id: "ars_nouveau:wand" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6A96E396A4CB3573"]
+			id: "44CF083A0956C2BA"
+			min_width: 300
+			rewards: [
+				{
+					id: "39D1EA5163D27419"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "31296C4794F4A919"
+					table_id: 3637815440280563950L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				count: 2L
+				id: "2E6BB14175C0BA47"
+				item: { count: 1, id: "ars_nouveau:source_jar" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["44CF083A0956C2BA"]
+			id: "48F086F47BECD904"
+			rewards: [
+				{
+					id: "7655EAA2187EAAB0"
+					table_id: 3637815440280563950L
+					type: "random"
+				}
+				{
+					id: "565AA8466F443967"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				id: "69FF6EF57AA412A0"
+				item: { count: 1, id: "ars_nouveau:imbuement_chamber" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["48F086F47BECD904"]
+			id: "1379EEBB93E3E7C7"
+			rewards: [
+				{
+					id: "0D4B93FC461E9B31"
+					table_id: 3637815440280563950L
+					type: "random"
+				}
+				{
+					id: "648C2CB10B6FAFC8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 4L
+				id: "3E3C870E905CBD9C"
+				item: { count: 1, id: "ars_nouveau:source_gem" }
+				type: "item"
+			}]
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["44CF083A0956C2BA"]
+			id: "2DC65F9F669992F0"
+			rewards: [
+				{
+					id: "579DA5BA621923F9"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "3A2AC2A3DFD38C53"
+					table_id: 3637815440280563950L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "5B94B69FFF0355CE"
+				item: { count: 1, id: "ars_nouveau:agronomic_sourcelink" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["48F086F47BECD904"]
+			hide_dependency_lines: true
+			id: "56695083ABF6E8F7"
+			rewards: [
+				{
+					id: "3D782A59B23F8819"
+					table_id: 3637815440280563950L
+					type: "random"
+				}
+				{
+					id: "1EAE2F9131AA2B71"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "217033A9BB7750C3"
+				item: { count: 1, id: "ars_nouveau:arcane_pedestal" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+	]
+}

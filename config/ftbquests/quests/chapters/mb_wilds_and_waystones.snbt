@@ -1,0 +1,261 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "none"
+	filename: "mb_wilds_and_waystones"
+	group: "398AF0573010144A"
+	icon: {
+		id: "naturescompass:naturescompass"
+	}
+	id: "24E10423DC574FD6"
+	images: [
+		{
+			alpha: 210
+			color: 3635255
+			height: 3.0d
+			id: "0F964D170AD24A15"
+			image: "#377837"
+			order: -5
+			rotation: 0.0d
+			width: 4.75d
+			x: 4.75d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 1188370
+			height: 2.75d
+			id: "6D21212A28229974"
+			image: "#122212"
+			order: -4
+			rotation: 0.0d
+			width: 4.5d
+			x: 4.75d
+			y: 0.5d
+		}
+		{
+			alpha: 210
+			color: 3635255
+			height: 3.0d
+			id: "372133A7110880A9"
+			image: "#377837"
+			order: -5
+			rotation: 0.0d
+			width: 6.75d
+			x: -5.25d
+			y: 0.5d
+		}
+		{
+			alpha: 230
+			color: 1386517
+			height: 2.75d
+			id: "675CDB0610A37FE4"
+			image: "#152815"
+			order: -4
+			rotation: 0.0d
+			width: 6.5d
+			x: -5.25d
+			y: 0.5d
+		}
+		{
+			height: 4.0d
+			id: "4058B4F13D54DE68"
+			image: "item:waystones:waystone"
+			order: -1
+			rotation: 0.0d
+			width: 4.0d
+			x: 0.0d
+			y: -4.0d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["46628E838DF061CA"]
+			hide_dependent_lines: true
+			id: "282F96C3C56AD63A"
+			min_width: 300
+			rewards: [
+				{
+					id: "37AA5375B25A85D2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7354C654A488971B"
+					table_id: 5524984008641949154L
+					type: "random"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			tasks: [{
+				id: "604FE8294A541709"
+				item: { count: 1, id: "naturescompass:naturescompass" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5DB16F60BD91DE96"
+				"7C2279A203864645"
+			]
+			id: "719F89486BE3086C"
+			min_width: 300
+			rewards: [
+				{
+					id: "48C2BE97CEB3AF44"
+					type: "xp_levels"
+					xp_levels: 6
+				}
+				{
+					id: "5430ADAD442B5567"
+					table_id: 1574429981263081093L
+					type: "choice"
+				}
+			]
+			shape: "pentagon"
+			size: 2.5d
+			tasks: [
+				{
+					id: "01ADF295DCFACD30"
+					item: { count: 1, id: "waystones:warp_stone" }
+					type: "item"
+				}
+				{
+					id: "2D972D6E6925A30A"
+					item: { count: 1, id: "biomesoplenty:maple_boat" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["282F96C3C56AD63A"]
+			id: "778294314C255D07"
+			rewards: [
+				{
+					id: "5BBB2CDA4F7246AD"
+					table_id: 5524984008641949154L
+					type: "random"
+				}
+				{
+					id: "41E0B16E6112D178"
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [{
+				id: "04B73FC6A87A35D8"
+				item: { count: 1, id: "biomesoplenty:jacaranda_boat" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["282F96C3C56AD63A"]
+			hide_dependent_lines: true
+			id: "5DB16F60BD91DE96"
+			rewards: [
+				{
+					id: "394BF83A3212A93F"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "4832C0CADF3C247B"
+					table_id: 5524984008641949154L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "213BE7B132274CC1"
+				item: { count: 1, id: "biomesoplenty:redwood_boat" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["282F96C3C56AD63A"]
+			id: "1F17EB00B60DBC14"
+			rewards: [
+				{
+					id: "611C98775D806B29"
+					type: "xp_levels"
+					xp_levels: 2
+				}
+				{
+					id: "125819DE3CEE6347"
+					table_id: 5524984008641949154L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "72FEA6891A1FC048"
+				item: { count: 1, id: "waystones:waystone" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1F17EB00B60DBC14"]
+			id: "1E3CD8EDA72D407A"
+			rewards: [
+				{
+					id: "269CD9ED1B511D86"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+				{
+					id: "5A455DE5FFDBF345"
+					table_id: 5524984008641949154L
+					type: "random"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "747A9467EEB36335"
+				item: { count: 1, id: "waystones:warp_stone" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["1F17EB00B60DBC14"]
+			hide_dependent_lines: true
+			id: "7C2279A203864645"
+			rewards: [
+				{
+					id: "6BDD571AF1811761"
+					table_id: 5524984008641949154L
+					type: "random"
+				}
+				{
+					id: "4B2398F4E507DB5F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				count: 2L
+				id: "19E437C7B8509A10"
+				item: { count: 1, id: "waystones:warp_scroll" }
+				type: "item"
+			}]
+			x: -7.5d
+			y: 0.5d
+		}
+	]
+}

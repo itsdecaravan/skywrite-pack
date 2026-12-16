@@ -1,0 +1,70 @@
+{
+	id: "11E2FE3B1522D2FA"
+	loot_size: 1
+	order_index: 22
+	rewards: [
+		{
+			count: 4
+			id: "534AB9D3B831D4D4"
+			item: {
+				count: 1
+				id: "mysticalagriculture:inferium_essence"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "6DD869A05B9C41C5"
+			item: {
+				count: 1
+				id: "productivebees:advanced_oak_beehive"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "2FF13088863DA0B9"
+			item: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "6A8C45C1B8C78578"
+			item: {
+				count: 1
+				id: "mysticalagriculture:prudentium_essence"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "4D54FEA233792EA4"
+			item: {
+				count: 1
+				id: "mysticalagriculture:tertium_essence"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "0F804071DBCA86FE"
+			item: {
+				count: 1
+				id: "productivebees:centrifuge"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "085512E68850580A"
+			item: {
+				count: 1
+				id: "cookingforblockheads:cooking_table"
+			}
+			weight: 3.0f
+		}
+		{ id: "01B2B2F6633C22B6", item: { count: 1, id: "mysticalagriculture:imperium_essence" } }
+	]
+}

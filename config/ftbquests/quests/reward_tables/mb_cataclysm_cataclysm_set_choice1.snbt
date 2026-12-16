@@ -1,0 +1,24 @@
+{
+	id: "0E8D137A2656F5B2"
+	loot_size: 1
+	order_index: 20
+	rewards: [
+		{
+			count: 2
+			id: "2ABD7F331390900D"
+			item: {
+				count: 1
+				id: "cataclysm:ignitium_ingot"
+			}
+		}
+		{ id: "4FE2AB28D715B6AD", item: { count: 1, id: "cataclysm:ignitium_upgrade_smithing_template" } }
+		{
+			count: 8
+			id: "5276FFC11117C52F"
+			item: {
+				count: 1
+				id: "minecraft:enchanted_golden_apple"
+			}
+		}
+	]
+}

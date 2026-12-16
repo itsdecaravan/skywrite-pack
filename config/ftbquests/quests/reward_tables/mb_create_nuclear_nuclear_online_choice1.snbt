@@ -1,0 +1,31 @@
+{
+	id: "3D7D044D2E3571A3"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{
+			count: 4
+			id: "33E4B1A2158EE3D1"
+			item: {
+				count: 1
+				id: "createnuclear:uranium_rod"
+			}
+		}
+		{
+			count: 8
+			id: "080AADE9C394FC01"
+			item: {
+				count: 1
+				id: "createnuclear:lead_ingot"
+			}
+		}
+		{
+			count: 2
+			id: "493BF67029695437"
+			item: {
+				count: 1
+				id: "createnuclear:reinforced_glass"
+			}
+		}
+	]
+}

@@ -1,0 +1,31 @@
+{
+	id: "34F907EE2BBE1093"
+	loot_size: 1
+	order_index: 23
+	rewards: [
+		{
+			count: 4
+			id: "5239A8D6B9241D42"
+			item: {
+				count: 1
+				id: "mysticalagriculture:imperium_essence"
+			}
+		}
+		{
+			count: 8
+			id: "0A14DDA640BBF20C"
+			item: {
+				count: 1
+				id: "productivebees:configurable_honeycomb"
+			}
+		}
+		{
+			count: 2
+			id: "60E21772092521A3"
+			item: {
+				count: 1
+				id: "farmersdelight:cooking_pot"
+			}
+		}
+	]
+}

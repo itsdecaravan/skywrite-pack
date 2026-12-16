@@ -1,0 +1,70 @@
+{
+	id: "67C84753688D716C"
+	loot_size: 1
+	order_index: 27
+	rewards: [
+		{
+			count: 4
+			id: "06A5F9903D14245C"
+			item: {
+				count: 1
+				id: "createpropulsion:platinum_ingot"
+			}
+			weight: 10.0f
+		}
+		{
+			count: 4
+			id: "76D025E0F5AFED2D"
+			item: {
+				count: 1
+				id: "createpropulsion:thruster"
+			}
+			weight: 9.0f
+		}
+		{
+			count: 4
+			id: "378F97C1C36128E1"
+			item: {
+				count: 1
+				id: "aeroworks:control_desk"
+			}
+			weight: 8.0f
+		}
+		{
+			count: 2
+			id: "3B16D0890C6FD1B9"
+			item: {
+				count: 1
+				id: "createpropulsion:wing"
+			}
+			weight: 6.0f
+		}
+		{
+			count: 2
+			id: "3FB134D86D91860C"
+			item: {
+				count: 1
+				id: "create:mechanical_bearing"
+			}
+			weight: 5.0f
+		}
+		{
+			count: 2
+			id: "0902BF4E4B092817"
+			item: {
+				count: 1
+				id: "createpropulsion:platinum_casing"
+			}
+			weight: 4.0f
+		}
+		{
+			id: "30EC65D442086CCA"
+			item: {
+				count: 1
+				id: "createpropulsion:solid_fuel_thruster"
+			}
+			weight: 3.0f
+		}
+		{ id: "22673C103F64C115", item: { count: 1, id: "aeroworks:throttle_quadrant_module" } }
+	]
+}

@@ -1,0 +1,1368 @@
+{
+	chapter.0A1C3A52DE93474A.title: "&6Getting Started"
+	chapter.1D581EA88FF97049.title: "&bExtreme Reactors"
+	chapter.20B27D5BA51FACCD.title: "&6Mekanism: Tiers of Power"
+	chapter.24E10423DC574FD6.title: "&aWilds and Waystones"
+	chapter.2F1C2CC7184C9D9D.title: "&6The Sky Blueprint"
+	chapter.3AD10096F3E82B24.title: "&6Power and Industry"
+	chapter.3C621653A895D607.title: "&cCataclysm"
+	chapter.3D802759FE6CE48F.title: "&6Applied Science"
+	chapter.4CB74BF12DA3461D.title: "&6Beyond the World"
+	chapter.55078F88BE792978.title: "&eMystical Harvest"
+	chapter.552281FCAD2AC73F.title: "&6Welcome to Skyforge"
+	chapter.5D6A35145272D748.title: "&dArs Nouveau: Arcane Arts"
+	chapter.6ABD1BCA4476533A.title: "&bCreate Nuclear"
+	chapter.775D6AF315996196.title: "&6Automation and Logistics"
+	chapter_group.1463DB017AD16CD2.title: "&d&lMagic"
+	chapter_group.31A2EB16EE709720.title: "&6&lMain Questline"
+	chapter_group.398AF0573010144A.title: "&a&lExploration"
+	chapter_group.3995E639FE871C6D.title: "&c&lBosses"
+	chapter_group.64C0C3AE7D679818.title: "&e&lNature"
+	chapter_group.6ECA6B1BA8122F2D.title: "&b&lTech"
+	image.0108592E56713B11.title: "Fuel and Moderation"
+	image.026389BAC3B6E902.title: "Building the Machines"
+	image.0490DBFFD6B27980.title: "&6Pipes: Four Kinds, Four Jobs"
+	image.0577715DA73399DF.title: "Chemistry"
+	image.05DB0028AE520C6E.title: "Tier Four - Fission"
+	image.073D85522259514B.title: "&6Pipes: Four Kinds, Four Jobs"
+	image.075B2AF6A069073C.title: "Waste Into Fuel"
+	image.077BE6C61909836B.title: "Wireless"
+	image.07C93290A3239266.title: "The Quantum Tier"
+	image.09091E06F1F1FA40.title: "Starter kit"
+	image.09D1535834F065A6.title: "Create Nuclear"
+	image.0C8DCD2005E169B1.title: "Cataclysm"
+	image.0C956B27510B29D6.title: "Tier One - The Craft"
+	image.0D5AD1393BBD4809.title: "Extreme Reactors"
+	image.0F87FFD4DDB35215.title: "Applied Science"
+	image.10E8502269EFC843.title: "Tier Six - Fusion"
+	image.1561202F65884751.title: "Building the Reactor"
+	image.157C98C6DDCEDB85.title: "Building the Machines"
+	image.17069334C8214858.title: "Packages and Post"
+	image.17AC78E50F607797.title: "Automation, the Basics"
+	image.1A6F06B0A316165A.title: "Mining and Processing"
+	image.1BC5F4480761CA17.title: "The Quantum Tier"
+	image.1C7FEA8CDE9C521A.title: "The Moon"
+	image.1DCA92B200B97D41.title: "&6The Leviathan"
+	image.1E5A60CA4FD4E718.title: "Mystical Harvest"
+	image.1FDD02A9FD79E67A.title: "Ignis, the Fire Titan"
+	image.207ACBEBC17EE507.title: "Mekanism: Tiers of Power"
+	image.256616C1DF4CE42A.title: "&6The Netherite Monstrosity"
+	image.25FC977CF89B2A46.title: "Automation, Advanced"
+	image.25FE844F60FC6C19.title: "The Infuser Line"
+	image.2623D6EFEA85C589.title: "Tier Two - Source"
+	image.26A9AA22E7CA32D3.title: "Tier Three - A Living Farm"
+	image.288857997655DD9C.title: "Tier Three - The Big Reactor"
+	image.29CC42C34E181FAE.title: "Tier Five - The Turbine"
+	image.3190BEFB106F6125.title: "Rail"
+	image.3350D5ED3A1DA953.title: "Starter kit"
+	image.34E106E765CAE93C.title: "The Netherite Monstrosity"
+	image.34F87A06A78AE1C3.title: "A Place for Everything"
+	image.3672C8A4FA6A349A.title: "&6Stress, Speed and SU"
+	image.377346E8B8630387.title: "Where the Quartz Grows"
+	image.382F41EDB89D89DD.title: "Automation, the Basics"
+	image.38E95D62581851F7.title: "Chemistry"
+	image.3AA1E3DFEA57A86B.title: "The Hive"
+	image.3BEBE30689C87097.title: "First Machines"
+	image.3C4A66DC92EBF724.title: "Automation, Advanced"
+	image.3CE5D848372DBB04.title: "The Kitchen"
+	image.3D3660B2ADC0E65D.title: "Tier Three - The Big Reactor"
+	image.3D67D6686F749DB5.title: "&6The Pipe Tiers"
+	image.4058B4F13D54DE68.title: "Wilds and Waystones"
+	image.440E107DB2B33B20.title: "Heat and Motion"
+	image.45001D0EDDF18451.title: "The Ender Guardian"
+	image.46597E7069B4B398.title: "Across the World"
+	image.46A4075D18B3BA3F.title: "Across the World"
+	image.4B2EB2E8E69C27F4.title: "The Essence Ladder"
+	image.4BBDF7B7A85B4760.title: "&6The Pipe Tiers"
+	image.4CDB2452B8CA0584.title: "Keeping It Cool"
+	image.4E0ED3CA70F49D29.title: "Hands That Never Tire"
+	image.4FC3F442BEF5C333.title: "The Leviathan"
+	image.513D703662C3C852.title: "The Turbine"
+	image.51745C9F7CFE31B0.title: "Starter kit"
+	image.55FD09C870DC1C93.title: "Tier Seven - Antimatter"
+	image.577A5A5A18687EF1.title: "Tier Six - Fusion"
+	image.57E453336D2E8A06.title: "Belts and Funnels"
+	image.58682162835B653B.title: "Tier Two - Source"
+	image.58986C06F0ADA2F0.title: "Tier Three - A Living Farm"
+	image.58C919707393077A.title: "Trophies"
+	image.58E717B2910B852D.title: "The Metal That Flies"
+	image.5B4220B8375B01E9.title: "&6The Alloy Ladder"
+	image.5C8920022D194D28.title: "Starter kit"
+	image.5EC03EF9C3968676.title: "Where Alloy Comes From"
+	image.5EDBC7DC1ADED367.title: "The Press and the Whisk"
+	image.603E4D3BBF6D510D.title: "Automation and Logistics"
+	image.61211C2F24ADB585.title: "&6Ignis"
+	image.6175EEED089090B4.title: "Getting Started"
+	image.64C7B48C242CB9A1.title: "Built to Leave"
+	image.64C9FBD4A2A83685.title: "Tier Seven - Antimatter"
+	image.659109B4F20831E7.title: "Starter kit"
+	image.65997B6B02AF0A33.title: "Tools of the Trade"
+	image.675CDB0610A37FE4.title: "Fast Travel"
+	image.68B8FF081F38C6B6.title: "Steering"
+	image.693AFDF6DE4BA113.title: "Starter kit"
+	image.69FC429575CFCF6C.title: "Tier Five - The Turbine"
+	image.6D21212A28229974.title: "Far Forests"
+	image.6DEDC49847B549B9.title: "Getting Off the Ground"
+	image.6F48CFE600A21ECA.title: "Tier Four - Fission"
+	image.7075767100E7215D.title: "Crush and Assemble"
+	image.717A40B472F1E4FE.title: "First Machines"
+	image.72ACCAA5106E7F98.title: "Brass and Its Machine"
+	image.73AE3DD753938F1A.title: "Tier One - The Craft"
+	image.759FDC28F5B76DCE.title: "Power and Industry"
+	image.7753EB78578B6A85.title: "Wind and Water"
+	image.780F10A8E920DC81.title: "&6The Alloy Ladder"
+	image.78400A8652361296.title: "Defeat &6Ignis to put its trophy here"
+	image.785529B44C2EE625.title: "Suited Up"
+	image.7B94F5530983D45C.title: "The Sky Blueprint"
+	image.7D20CA9C3739258C.title: "Wireless"
+	image.7D2203916A240E17.title: "Beyond the World"
+	image.7D72F51B84655D75.title: "Where the Quartz Grows"
+	image.7E47275DFB57A5DD.title: "Ars Nouveau: Arcane Arts"
+	image.7E8703E6743BBF7A.title: "Keeping the Lights On"
+	quest.004C607CE64EA68F.quest_desc: [
+		"Every pipe family comes in four tiers: Basic, Advanced, Elite and Ultimate. The tier decides throughput — how much fluid, gas or power moves through per tick."
+		"You upgrade by crafting the next tier above the old one, then right-clicking your existing pipe with it to replace it in place."
+		"&eAdvanced&r costs Infused Alloy. &eElite&r costs Reinforced Alloy. &eUltimate&r costs Atomic Alloy."
+		"&eTip:&r a Basic tube feeding an Elite machine is the bottleneck. A thousand upgrades elsewhere will not fix it."
+	]
+	quest.004C607CE64EA68F.quest_subtitle: "&6The Pipe Tiers"
+	quest.004C607CE64EA68F.title: "&6Four Tiers of Everything"
+	quest.008C88AAD38189D2.quest_desc: [
+		"Four of them, in the centre of the meteorite: logic, calculation, engineering and silicon. Each one is a stamp for a different processor."
+		"They do not break. Once you have all four you never need to look for a meteorite again."
+		"&eTip:&r if one is missing, the compass points at the next meteorite. Some players visit three before they have a full set."
+	]
+	quest.008C88AAD38189D2.title: "&6The Presses"
+	quest.00BBEA2E23005CCD.quest_desc: [
+		"Where heat and waste come out, and where a redstone signal goes in to shut it down."
+		"Wire a switch to it. A reactor you cannot turn off from a distance is a reactor you will regret."
+	]
+	quest.00BBEA2E23005CCD.title: "Reactor Ports"
+	quest.01178523589F6C7F.quest_desc: [
+		"The brain, bolted to an outside face. Right-click it for heat, fuel and output; it is also the block that decides whether your reactor shape is legal."
+		"If it is red, it is telling you exactly what is missing."
+	]
+	quest.01178523589F6C7F.title: "&6The Controller"
+	quest.036E77AB5FD2B81F.quest_desc: [
+		"You will be underground constantly in this pack, and the caves down there are generous with ore and ungenerous with mercy."
+		"Coal and sticks, a stack at a time. Carry more than you think you need."
+	]
+	quest.036E77AB5FD2B81F.title: "Light the Dark"
+	quest.05C759EDCC14142B.quest_desc: [
+		"Nitrogen, cooled down, is the good coolant. It is made from nitrate ore and takes a bit of processing — and it is worth it."
+		"Get nitrogen flowing before you switch anything on."
+	]
+	quest.05C759EDCC14142B.title: "&6Cooled Nitrogen"
+	quest.05F091B8C30662B7.quest_desc: [
+		"A rocket is a bench recipe with a shape: nose cone, fins, engine, tank. Each part is made on the launch bench itself."
+		"The fins come first. Nothing else here is subtle."
+	]
+	quest.05F091B8C30662B7.quest_subtitle: "Built to Leave"
+	quest.05F091B8C30662B7.title: "Fins and Nose Cones"
+	quest.0750BCD8F4685FCF.quest_desc: [
+		"Ignitium armour, and the template that lets you build it. Nothing in this pack protects you better, and nothing in this pack was harder to earn."
+		"The things that were hunting you have become the things you are wearing. Good."
+		"&eTip:&r bring a friend. Every boss here is tuned for more than one player, and most of them heal."
+	]
+	quest.0750BCD8F4685FCF.title: "&6Wearing the Storm"
+	quest.078CD784FA7BE94F.quest_desc: [
+		"The window into the network: every item in every cell, listed in one searchable panel, pullable out by name."
+		"This is the moment the whole thing stops feeling like machinery and starts feeling like magic."
+	]
+	quest.078CD784FA7BE94F.title: "&6The Terminal"
+	quest.0843C9A2761AB12E.quest_desc: [
+		"The encoder you have writes one recipe at a time. This one writes patterns for whole production chains, and the network runs them recursively."
+		"Ask it for a machine and it will craft the machine, the casing, the ingots and the ore processing that fed them."
+	]
+	quest.0843C9A2761AB12E.title: "&6Advanced Patterns"
+	quest.084CAC4C438ECAD1.quest_desc: [
+		"The full manual for the storage network, written by the people who made it. Craft it, open it, and read the Getting Started page before you build a single cable."
+		"&eTip:&r read it in-game rather than online — it matches the version you are actually running."
+	]
+	quest.084CAC4C438ECAD1.title: "&6Applied Energistics: The Guide"
+	quest.08D7764031DDA350.quest_desc: [
+		"Coal, baked until it is no longer coal. Graphite slows the reaction down, which is exactly what keeps a reactor from melting."
+		"You want a chest of these. Every fuel rod sits inside a block of it."
+	]
+	quest.08D7764031DDA350.title: "&6Graphite Bars"
+	quest.09224D1145368ADD.quest_desc: [
+		"Craft it, hold it, and it points at the nearest fallen star. A meteorite always carries an inscriber press inside — and presses cannot be made, only found or copied."
+		"This is the single most important quest in the chapter. Without presses you cannot build a network at all."
+		"&eTip:&r go with an empty inventory and a good pickaxe. The meteorite is made of a stone that resists ordinary tools."
+	]
+	quest.09224D1145368ADD.title: "&6The Meteorite Compass"
+	quest.0B6C4DD7CFDF279A.quest_desc: [
+		"The block that puts things onto a belt, and the one that takes them off. Point one at a chest and it extracts; point it at a belt and it inserts."
+		"Andesite funnels are cheap and take whatever they can grab."
+	]
+	quest.0B6C4DD7CFDF279A.title: "Funnels"
+	quest.0C05E1A691053E78.quest_desc: [
+		"The most important item in this mod and the one nobody makes soon enough. It rotates, configures and copies settings between machines."
+		"Sneak-right-click a machine to copy its settings, then right-click another to paste them. You will do this a hundred times."
+		"&eTip:&r it also toggles a pipe's connection mode: normal, pull, push or none. That is how you build a network that only flows one way."
+	]
+	quest.0C05E1A691053E78.quest_subtitle: "&6Pipes: Four Kinds, Four Jobs"
+	quest.0C05E1A691053E78.title: "&6The Configurator"
+	quest.0CE2BED81BDE38DD.quest_desc: [
+		"The first machine to build, and the humblest. Feed it power and it charges crystals, turning plain ones into charged ones without a trip to a meteorite."
+		"&eTip:&r this means you never run out of charged certus again. Build it before you build anything else."
+	]
+	quest.0CE2BED81BDE38DD.quest_subtitle: "Building the Machines"
+	quest.0CE2BED81BDE38DD.title: "The Charger"
+	quest.0D22752BB7D50989.quest_desc: [
+		"The main line runs in order: Getting Started, then Power and Industry, Automation and Logistics, The Sky Blueprint, Applied Science, and finally Beyond the World."
+		"Each one assumes nothing but the chapter before it. If you are ever lost, go back to the main line and it will point you forward."
+		"The side chapters — Mekanism, Magic, Nature, Exploration, Bosses — unlock on their own and can be done at any time."
+	]
+	quest.0D22752BB7D50989.quest_subtitle: "The Road Ahead"
+	quest.0D22752BB7D50989.title: "&6Where This All Goes"
+	quest.0E22A63166B8E6FC.quest_desc: [
+		"Hunger is the quiet way this pack kills new players. Long builds and long walks both burn through food."
+		"Cook it before you eat it — cooked meat is worth far more than raw."
+		"&eTip:&r a stack of bread in your bag costs almost nothing and has saved more workshops than any machine."
+	]
+	quest.0E22A63166B8E6FC.title: "Eat Something"
+	quest.0E26A33C0E35688A.quest_desc: [
+		"Two more worth knowing about: &eJEI&r answers every recipe question, and &eJade&r shows you what any block in the world is just by looking at it."
+		"Between those two and the guide books, you should never have to leave the game to look something up."
+	]
+	quest.0E26A33C0E35688A.title: "The Rest of the Kit"
+	quest.0E8A5D6F909F89E8.quest_desc: [
+		"Fuel it, stand back, and press the button. The tier one rocket reaches the Moon and no further."
+		"Land somewhere flat. The Moon is not known for its patience with hillsides."
+	]
+	quest.0E8A5D6F909F89E8.title: "&6The Tier One Rocket"
+	quest.0F31F395FFEA05D0.quest_desc: [
+		"Trains run on rails because rails hold them up. A ship has nothing holding it up but its own wings and the stubbornness of its pilot."
+		"This is the chapter where the workshop leaves the ground. Build small first."
+	]
+	quest.0F31F395FFEA05D0.title: "&6Something With Wings"
+	quest.0F8701AD229D6535.quest_desc: [
+		"Engineer's goggles tell you the speed and stress of every shaft and machine you look at. Without them you are guessing."
+		"Wear them in the head slot. They clip over any helmet you already have."
+		"&eTip:&r a machine stalling at low speed usually means too much stress, not too little power. The goggles will tell you which."
+	]
+	quest.0F8701AD229D6535.title: "&6Engineer's Goggles"
+	quest.10BAEE4E3308FADA.quest_desc: [
+		"The stick that casts what the book has written. It is not a weapon; it is a tool with a very strange handle."
+		"Every spell you compose in the book gets a place on this wand's wheel."
+	]
+	quest.10BAEE4E3308FADA.quest_subtitle: "Tier One - The Craft"
+	quest.10BAEE4E3308FADA.title: "The Enchanter's Wand"
+	quest.1172CB2770FE1D75.quest_desc: [
+		"Osmium pressed into a tougher shape. Half of the pack's mid-tier machinery will not be built without it."
+		"Keep the crusher busy on osmium for a while before you build anything else."
+	]
+	quest.1172CB2770FE1D75.title: "Osmium Compressor"
+	quest.11BDE6F4FA3563D2.quest_desc: [
+		"A heavy, dull ore found deep. It does not glow and it will not hurt you in the ground, which is the last point at which that is true."
+		"Bring a good pickaxe. You will need a great deal of it."
+	]
+	quest.11BDE6F4FA3563D2.quest_subtitle: "Mining and Processing"
+	quest.11BDE6F4FA3563D2.title: "Uranium Ore"
+	quest.120AFC7ACDD8587E.quest_desc: [
+		"A campfire that burns brighter than it should and enriches what sits on it overnight. The free version of the machine you actually want."
+		"Stand back from it. It is not decorative — anything alive nearby comes out the other side changed."
+	]
+	quest.120AFC7ACDD8587E.title: "Enriching Fire"
+	quest.1379EEBB93E3E7C7.quest_desc: [
+		"The purple crystal at the heart of every recipe here. You will need a great many of them."
+		"They also drop from the glowing ore underground, if you would rather swing a pickaxe."
+	]
+	quest.1379EEBB93E3E7C7.title: "Source Gems"
+	quest.13B1B6B2C9FFD680.quest_desc: [
+		"Steel and lead, formed into the shell. Lead is what stops the radiation going where you are, so there is no cheap substitute."
+		"Mine the lead yourself — it turns up alongside the uranium and it is not optional."
+	]
+	quest.13B1B6B2C9FFD680.quest_subtitle: "The Reactor"
+	quest.13B1B6B2C9FFD680.title: "&6Reactor Casing"
+	quest.1413CABFEDD70EB6.quest_desc: [
+		"Iron in hand, the shop can finally open. This is where the pack's real business begins: things that turn, things that crush, things that breathe steam."
+		"Everything from here is built from one humble mixture. Get it right and the rest follows."
+	]
+	quest.1413CABFEDD70EB6.title: "&6Andesite Alloy"
+	quest.14F1DA65E68BDC97.quest_desc: [
+		"Iron plus a pinch of carbon, pressed under an infuser, becomes steel. The carbon comes from coal ground down in an enrichment chamber."
+		"Steel is the gate to every serious machine in this pack. Start a chest of it."
+	]
+	quest.14F1DA65E68BDC97.title: "&6Steel"
+	quest.1589203B99AC7A9D.quest_desc: [
+		"The crafting unit you actually use. Stack these into a shape and attach storage — the network now has the memory to run a whole production chain at once."
+		"One unit is enough to start. Add co-processing later when the chains get long."
+	]
+	quest.1589203B99AC7A9D.title: "The Crafting CPU"
+	quest.163C0337E3928FBB.quest_desc: [
+		"Reactor on one side, turbine on the other, steam between them. This single build will out-produce everything else in the pack put together."
+		"And the waste that used to be a problem is now a second fuel supply, running through a reprocessor."
+		"&eTip:&r set the reactor's control rods to 60% for a start. A reactor running flat out is a reactor you will be rebuilding."
+	]
+	quest.163C0337E3928FBB.title: "&6The Whole Installation"
+	quest.164A5440466E628C.quest_desc: [
+		"The bearing that turns a pile of blocks into a moving contraption. Superglue the hull to it and the whole assembly becomes a vehicle."
+		"Every ship you build starts with one of these bolted to its spine."
+	]
+	quest.164A5440466E628C.quest_subtitle: "Getting Off the Ground"
+	quest.164A5440466E628C.title: "&6A Contraption That Moves"
+	quest.16C9BF9607DCEA92.quest_desc: [
+		"Something in the deep water that is very much larger than you, and cannot be fought from the shore."
+		"It is invincible out of the water — you have to get in with it. Bring water breathing and a weapon that works underwater."
+		"&eTip:&r a trident and Depth Strider turn this from a nightmare into a fight."
+	]
+	quest.16C9BF9607DCEA92.quest_subtitle: "The Leviathan"
+	quest.16C9BF9607DCEA92.title: "&6The Leviathan"
+	quest.17A0C3A3A3DF5327.quest_desc: ["Thick glass you can actually see through. Build the reactor's walls from this and you can watch it work without standing in front of an open port."]
+	quest.17A0C3A3A3DF5327.title: "Reinforced Glass"
+	quest.18A25494DCF08B8D.quest_desc: [
+		"The socket the network plugs into. Feed it power and everything downstream comes alive."
+		"A network without power is a very expensive pile of glass and cable."
+	]
+	quest.18A25494DCF08B8D.title: "Take the Power"
+	quest.18C320431C7B2F2A.quest_desc: [
+		"The brain. Right-click: green means the ring is built correctly, red means it is telling you what is wrong."
+		"Power it, fuel it, aim the lasers, and light it. Fusion is the biggest single power source in this pack."
+		"&eTip:&r it produces enormous heat. Run it into a second turbine rather than straight into cables."
+	]
+	quest.18C320431C7B2F2A.title: "&6Fusion"
+	quest.195D77FDA1756FFF.quest_desc: [
+		"Ethylene burned for power. The fuel comes from crushed crops through a pressurised reaction chamber, and it gives several times what a heat generator manages."
+		"One of these plus a farm outruns everything you built in the last chapter."
+	]
+	quest.195D77FDA1756FFF.title: "&6Burning Gas"
+	quest.19814FE8BECEE04A.quest_desc: [
+		"The fusion reactor is lit by a bank of lasers aimed at one spot, and this is the lens they focus through."
+		"It is the first part of the build and it tells you how many lasers the reactor expects. Build the array to match."
+	]
+	quest.19814FE8BECEE04A.quest_subtitle: "Tier Six - Fusion"
+	quest.19814FE8BECEE04A.title: "&6Laser Focus Matrix"
+	quest.198772FB92CF3B24.quest_desc: [
+		"Everything you have built so far turns wheels. This one turns the ground to glass."
+		"The reactor in this chapter is built out of Create parts, uses Create rotation, and will irradiate anything standing near it when it misbehaves."
+		"&eTip:&r read the whole chapter before you build. Especially the one about the suit."
+	]
+	quest.198772FB92CF3B24.title: "&6The Green Stone"
+	quest.19D13EA247F144FF.quest_desc: [
+		"The shell. Build it as a solid hollow box — casing on every face, nothing inside but the parts you add."
+		"Bigger is stronger. A 5x5x5 fits in a room; a 9x9x9 needs its own building. Start small."
+		"&eTip:&r right-click the controller once the shell is closed and it will tell you if the shape is wrong."
+	]
+	quest.19D13EA247F144FF.quest_subtitle: "Building the Reactor"
+	quest.19D13EA247F144FF.title: "&6Reactor Casing"
+	quest.1A8952138D054E87.quest_desc: [
+		"A whisk that spins above a basin. Fill the basin with ingredients and it stirs until something new appears."
+		"Mixing needs heat for most recipes — that comes in the next chapter."
+	]
+	quest.1A8952138D054E87.title: "A Rotating Whisk"
+	quest.1B236223D71243B9.quest_desc: [
+		"A little blaze, caged and fed. It sits under a basin and heats it, turning mixing into actual crafting."
+		"Feed it coal and it stays lit. Feed it a blaze cake and it runs hot enough for the recipes that demand it."
+		"&eTip:&r catch the blaze with an empty burner in hand — you do not need to fight it first."
+	]
+	quest.1B236223D71243B9.title: "&6The Blaze Burner"
+	quest.1C356D990A7750AF.quest_desc: [
+		"The shell, built as a hollow box — casing on every face, ports in the walls, fuel rods standing inside."
+		"Right-click the controller once it is closed and it will tell you if the shape is wrong."
+	]
+	quest.1C356D990A7750AF.title: "&6Reactor Casing"
+	quest.1C3912074FFB1F59.quest_desc: [
+		"The conveyor belt, and the first machine most people build that actually looks like a factory."
+		"Hold the belt item and right-click the block you want it to start on, then right-click the block it should end at. Shafts at either end turn it."
+		"&eTip:&r belts carry items, players and entities. They also carry things sideways and up if you angle them."
+	]
+	quest.1C3912074FFB1F59.quest_subtitle: "Belts and Funnels"
+	quest.1C3912074FFB1F59.title: "&6The Mechanical Belt"
+	quest.1D20B17B917C4169.quest_desc: [
+		"Where fuel and laser feed go in. Each port takes a specific thing, and the controller rejects the build if one is missing."
+		"Check the controller's status page — it names exactly what the reactor is still waiting for."
+	]
+	quest.1D20B17B917C4169.title: "Fusion Ports"
+	quest.1D6A1FF1AFAF4AAD.quest_desc: [
+		"Lay track and the world shrinks. A Create train carries crates, players and whole factories, and it does not care about the terrain in between."
+		"Curves are made by holding the track in your hand and dragging — you do not need a straight line."
+	]
+	quest.1D6A1FF1AFAF4AAD.quest_subtitle: "Rail"
+	quest.1D6A1FF1AFAF4AAD.title: "&6Train Track"
+	quest.1DFF5CC0CDB10E3C.quest_desc: [
+		"Tells a frogport which packages to accept and which to send back. Without a filter every port on an address takes everything, which is usually not what you want."
+	]
+	quest.1DFF5CC0CDB10E3C.title: "Package Filters"
+	quest.1E3CD8EDA72D407A.quest_desc: [
+		"A hand-held stone that opens the travel list wherever you stand. The single most useful item in this chapter."
+		"It needs experience to use, and the cost rises the further you travel."
+	]
+	quest.1E3CD8EDA72D407A.title: "&6The Warp Stone"
+	quest.1EBC9D2E16474A21.quest_desc: [
+		"A fan that blows air. Point it at fire and it smelts everything on a belt in front of it, faster than any furnace."
+		"Point it at water and it washes items. Point it at a soul fire and it does something less pleasant to them."
+		"&eTip:&r a fan in bulk mode smelts a whole stack at once. This is how every automatic ore line in the pack starts."
+	]
+	quest.1EBC9D2E16474A21.title: "&6The Encased Fan"
+	quest.1F17EB00B60DBC14.quest_desc: [
+		"Place one, right-click it, name it. Now you have a destination you can return to from anywhere in the world."
+		"Put the first one at home and never lose your workshop again."
+	]
+	quest.1F17EB00B60DBC14.quest_subtitle: "Fast Travel"
+	quest.1F17EB00B60DBC14.title: "&6The Waystone"
+	quest.1FAA736A34549BE4.quest_desc: [
+		"Coolers keep the temperature in the range where the reactor runs instead of failing. Place them where the blueprint shows them."
+		"&eTip:&r if the temperature is climbing and will not settle, the problem is almost always the coolant supply, not the coolers."
+	]
+	quest.1FAA736A34549BE4.title: "The Coolers"
+	quest.20774A91CB36AA6E.quest_desc: [
+		"The yellow cake at the end of the refining chain, and the thing that actually goes into a fuel rod."
+		"You will need an enriching fire for this — a campfire fed the right way, or the proper machine once you have the parts."
+		"&eTip:&r yellowcake is where the danger starts. Keep it away from your bed."
+	]
+	quest.20774A91CB36AA6E.title: "&6Yellowcake"
+	quest.20B767842503B2B5.quest_desc: [
+		"The perfect version. Place it with a seed and it grows new crystals on its own forever, without ever being consumed."
+		"It cannot be made — it has to be found, or made from a flawless one you found. This is the whole reason to keep exploring."
+		"&eTip:&r put it somewhere safe and lit. Farmed secretly, this block is worth more than your whole factory."
+	]
+	quest.20B767842503B2B5.title: "&6Flawless Budding Quartz"
+	quest.20F7A0FF9D6AEC83.quest_desc: [
+		"Steam spins your shafts, but the machines in this chapter run on electricity, and electricity has to be made somewhere."
+		"A heat generator is the humblest start: lava or a burning furnace below, wires out the back. Ugly, but it lights the workshop."
+	]
+	quest.20F7A0FF9D6AEC83.title: "&6Something to Burn"
+	quest.21A5009763C653A7.quest_desc: [
+		"Finished quests glow. Click the reward to actually take it — nothing arrives on its own."
+		"Most pay out in experience plus the materials for the very next step. Take them; workshops are expensive."
+	]
+	quest.21A5009763C653A7.title: "Getting Paid"
+	quest.21D20E125B407B1E.quest_desc: [
+		"Heavy water through an electrolytic separator — and the separator you already built is exactly the right machine."
+		"Fill a couple of chemical tanks before you start, not during."
+	]
+	quest.21D20E125B407B1E.title: "Deuterium"
+	quest.222DC128FDF76AE1.quest_desc: [
+		"A pale, heavy metal found deep in the stone, and the only thing that survives the heat and stress of a thruster."
+		"Bring a good pickaxe and a light. The deep layers are not friendly."
+		"&eTip:&r crush the ore rather than smelting it — the extra dust doubles your yield."
+	]
+	quest.222DC128FDF76AE1.quest_subtitle: "The Metal That Flies"
+	quest.222DC128FDF76AE1.title: "&6Platinum"
+	quest.2308D4D6144A269D.quest_desc: ["The block that holds the patterns and pushes them at the assembler. It is what makes a machine part of your factory instead of a thing you walk to."]
+	quest.2308D4D6144A269D.title: "&6Pattern Provider"
+	quest.23DB9CD47EC6F7CC.quest_desc: [
+		"Columns that go inside the shell, standing on the floor and reaching the ceiling. This is where the yellorium sits and where the heat is born."
+		"Every one of them must be surrounded by something that can take it. Graphite is the cheap answer."
+	]
+	quest.23DB9CD47EC6F7CC.title: "Fuel Rods"
+	quest.258B01B0EF6FE57E.quest_desc: [
+		"Put it high and it runs day and night. At ground level it barely bothers — height is everything with these."
+		"The tall white machines on the skyline of every industrial town are exactly this."
+	]
+	quest.258B01B0EF6FE57E.title: "Catch the Wind"
+	quest.25B8AACC6355D554.quest_desc: [
+		"A quadruped lump of netherite and bad temper, wandering a ruined fortress in the Nether."
+		"It charges and it does not stop. Fight it in the open, not in a corridor."
+		"&eTip:&r it destroys blocks. Build nothing you intend to keep."
+	]
+	quest.25B8AACC6355D554.quest_subtitle: "The Netherite Monstrosity"
+	quest.25B8AACC6355D554.title: "&6The Netherite Monstrosity"
+	quest.25DA235331A7B06D.quest_desc: [
+		"Order a quantum craft from anywhere in the world and have it delivered where you stand."
+		"At this point the question stops being what can you build and starts being what do you still want to walk to."
+	]
+	quest.25DA235331A7B06D.title: "&6Order From Anywhere"
+	quest.2810263DADBD242F.quest_desc: [
+		"The Tattered Tome is the whole magic school in one book: every glyph, every ritual, every recipe."
+		"Open it as soon as the Ars Nouveau chapter starts and keep it in your hotbar. Half the confusion in that mod is just not having read the first three pages."
+	]
+	quest.2810263DADBD242F.title: "&6Ars Nouveau: The Tome"
+	quest.282C5E0ECDBE3B17.quest_desc: [
+		"The brain of the reactor and the block you will stare at nervously. Heat, fuel and output, all on one screen."
+		"If the heat climbs past the limit, raise every control rod immediately."
+	]
+	quest.282C5E0ECDBE3B17.title: "&6The Reactor Controller"
+	quest.282D2453A4BBD758.quest_desc: [
+		"A thin rod of alloy that carries rotation across your machines. Cheap, and you will make hundreds of them."
+		"Shift-click one onto another to extend it. They do not need to be straight — a wrench bends the joint."
+	]
+	quest.282D2453A4BBD758.quest_subtitle: "Wind and Water"
+	quest.282D2453A4BBD758.title: "Shafts"
+	quest.282F96C3C56AD63A.quest_desc: [
+		"This world is not the one you memorised. There are forests out there that do not exist in ordinary Minecraft, and they are full of wood you have never held."
+		"You cannot see them from the workshop door. Get a compass first."
+	]
+	quest.282F96C3C56AD63A.title: "&6A Compass for the Wilds"
+	quest.28773DB6A563DD62.quest_desc: [
+		"Two ores in, three ores out. The single best first purchase in the pack — it pays for itself in an afternoon of mining."
+		"Feed it raw ore. It does not need the furnace first."
+	]
+	quest.28773DB6A563DD62.title: "Twice the Ore"
+	quest.28AFE3C8DCC932CE.quest_desc: [
+		"Raw uranium through a Create millstone or crushing wheel becomes powder. Everything useful in this mod starts as powder."
+		"&eTip:&r crush it, do not smelt it. Smelting raw ore here wastes the good part."
+	]
+	quest.28AFE3C8DCC932CE.title: "Uranium Powder"
+	quest.28FCA4FEAAE8D1FB.quest_desc: [
+		"Two shafts at an angle need a gear to keep turning. Cogwheels hand rotation sideways, and a large cogwheel halves or doubles the speed when it meets a small one."
+		"This is the whole trick of the pack: speed in, torque out."
+	]
+	quest.28FCA4FEAAE8D1FB.title: "Cogwheels"
+	quest.2A321F982043986F.quest_desc: [
+		"Helmet, suit, legs and boots. Without all four you have roughly thirty seconds of useful life on the Moon."
+		"Steel and oxygen gear will do for the first suit. Better metal makes a tougher one."
+		"&eTip:&r the suit is not armour. Wear it in the chest slots and keep your real gear in your bag."
+	]
+	quest.2A321F982043986F.quest_subtitle: "Suited Up"
+	quest.2A321F982043986F.title: "&6A Suit That Breathes"
+	quest.2A3E1DA6631C1E28.quest_desc: [
+		"Infused alloy pressed with enriched diamond. This is the Elite-tier alloy: the gate between a working plant and a fast one."
+		"Enriched diamond is a diamond run through the enrichment chamber — a plain diamond will not do it."
+	]
+	quest.2A3E1DA6631C1E28.title: "&6Reinforced Alloy"
+	quest.2ADA4F3056202EDF.quest_desc: [
+		"A basin is the second half of the mixer. Put the mixer above it, ingredients inside, and it stirs them together."
+		"Most of the pack's mid-tier materials are made exactly this way: something in a basin, something heated underneath."
+	]
+	quest.2ADA4F3056202EDF.quest_subtitle: "Heat and Motion"
+	quest.2ADA4F3056202EDF.title: "The Basin"
+	quest.2B3D0DCBFA8F8BC5.quest_desc: [
+		"Vector thrusters you can aim, a tilt adapter to steer with, and a pilot at a desk. That is a flying machine, not a falling one."
+		"Glue the whole thing down, name it, and try not to park it in a tree."
+		"&eTip:&r keep the first craft small and slow. A heavy ship with one thruster is a very expensive hole in the ground."
+	]
+	quest.2B3D0DCBFA8F8BC5.title: "&6Airborne"
+	quest.2BA11A1952F243FC.quest_desc: [
+		"The panel that reads temperature, output and fuel. It is also the switch."
+		"&eTip:&r check it every single time before you walk away. This machine does not stop when you leave."
+	]
+	quest.2BA11A1952F243FC.quest_subtitle: "Safety, and Why You Want It"
+	quest.2BA11A1952F243FC.title: "&6The Controller"
+	quest.2C2DF8FA40C7D2A7.quest_desc: ["The orange tier. This is where the essence starts being worth more than the crop it came from.", "Tertium seeds grow the metals you are always short of."]
+	quest.2C2DF8FA40C7D2A7.title: "Tertium"
+	quest.2D67C858FAC5E0AB.quest_desc: [
+		"Four pieces, lead-lined, and not negotiable. The reactor irradiates the area around it even when it is behaving."
+		"Wer it every time you go near the thing. Irradiated animals are what happens to things that do not."
+	]
+	quest.2D67C858FAC5E0AB.title: "&6The Suit"
+	quest.2D9308285B7EB7C8.quest_desc: [
+		"A casing bundles a mechanism into a block you can build with. Andesite ones are the cheap, honest workhorses."
+		"Everything that needs to sit in the world with a face on it starts with one of these."
+	]
+	quest.2D9308285B7EB7C8.quest_subtitle: "The Press and the Whisk"
+	quest.2D9308285B7EB7C8.title: "Andesite Casing"
+	quest.2DC65F9F669992F0.quest_desc: [
+		"A sourcelink harvests growth itself: put a farm around it and it fills jars from your crops without you touching anything."
+		"This is the chapter's answer to a generator. Magic that feeds itself."
+	]
+	quest.2DC65F9F669992F0.quest_subtitle: "Tier Three - A Living Farm"
+	quest.2DC65F9F669992F0.title: "&6Free Power, Grown"
+	quest.2DD4A240C091AE1C.quest_desc: [
+		"A ticker board that reads a storage block and shows the world what is inside it, live, on a screen."
+		"Mount one on the wall of your warehouse and you can see your stock without opening a single chest."
+		"&eTip:&r right-click it to pick which face and which item it reports on."
+	]
+	quest.2DD4A240C091AE1C.title: "&6The Stock Ticker"
+	quest.2E29E719D10B7260.quest_desc: [
+		"The top of the ladder. Reinforced alloy and refined obsidian, pressed together, and only then do the Ultimate machines and pipes unlock."
+		"Refined obsidian is a production line of its own: obsidian through a purification chain, then into the infuser."
+		"&eTip:&r do not build a single Ultimate part until you can make refined obsidian steadily. It is expensive and you will need hundreds."
+	]
+	quest.2E29E719D10B7260.title: "&6Atomic Alloy"
+	quest.2E2D0C91159FC250.quest_desc: [
+		"A chute with a filter on its lip. It refuses everything you did not ask for — the difference between a sorted warehouse and a junk heap."
+		"Filter by attribute if you are lazy and want a whole category in one go."
+	]
+	quest.2E2D0C91159FC250.title: "The Fussy Chute"
+	quest.2EA137F9C6DBA898.quest_desc: [
+		"The yellow-green ore you have been walking past. Smelt it, or crush it into dust first for a better yield."
+		"It is the fuel for everything in this chapter, and a reactor eats it by the hundred."
+	]
+	quest.2EA137F9C6DBA898.quest_subtitle: "Fuel and Moderation"
+	quest.2EA137F9C6DBA898.title: "Yellorite Ore"
+	quest.2EC0D0D98BA3678B.quest_desc: [
+		"Item pipes. They pull from a machine's output and push into the next one, and unlike the others they can be told exactly where each item goes."
+		"Right-click one with the Configurator to set it to pull or push. Without that, items sit in it and nothing moves."
+		"&eTip:&r the Restrictive Transporter lets one item per slot through; the Diversion Transporter routes by redstone signal."
+	]
+	quest.2EC0D0D98BA3678B.title: "Logistical Transporter (Items)"
+	quest.2EFF49A00B1BDF8E.quest_desc: [
+		"Splits water into hydrogen and oxygen. Both are useful; one of them is the reason your generator works at all."
+		"Give it a tank and a steady water supply and it will never stop."
+	]
+	quest.2EFF49A00B1BDF8E.quest_subtitle: "Chemistry"
+	quest.2EFF49A00B1BDF8E.title: "&6Splitting Water"
+	quest.3031E7ABD9E043AD.quest_desc: [
+		"Combs go in one end, honey and metal and gems come out the other. Some bees produce literal ingots — that is not a typo."
+		"Give it power and it works twice as fast."
+	]
+	quest.3031E7ABD9E043AD.title: "&6The Centrifuge"
+	quest.321FFD9B216200D4.quest_desc: [
+		"Tritium comes from lithium, and lithium comes from the ground or a brine chain. It is the slow half of the fuel."
+		"Automate both before building the reactor. Standing at a separator while a fusion reactor waits is a sad evening."
+	]
+	quest.321FFD9B216200D4.title: "Tritium"
+	quest.3257D1BEE8BF46C5.quest_desc: [
+		"A second, larger book. More glyph slots, more spell, fewer things you cannot do."
+		"The book is also the workshop: open it and you can rewrite any spell you know as many times as you like. Nothing here is permanent."
+		"&eTip:&r a spell is a sentence: shape, then effect, then modifiers. Short sentences cast fast; long ones do not."
+	]
+	quest.3257D1BEE8BF46C5.title: "&6The Mage's Book"
+	quest.328DC3E87DC1151C.quest_desc: [
+		"A fission reactor makes heat, not electricity. The turbine is the other half: steam in one end, an enormous amount of power out the other."
+		"Build it as a tall hollow cylinder of casing, with the rotor inside and a vent at the top."
+	]
+	quest.328DC3E87DC1151C.quest_subtitle: "Tier Five - The Turbine"
+	quest.328DC3E87DC1151C.title: "&6Turbine Housing"
+	quest.32972D8A8CD2B71B.quest_desc: [
+		"Sends rotation in three directions at once, and lets you turn a corner without a chain of shafts."
+		"It attaches on all six faces, so you can build a proper junction instead of a staircase of blocks."
+	]
+	quest.32972D8A8CD2B71B.title: "The Gearbox"
+	quest.32D67D7193264AC4.quest_desc: [
+		"One bench that knows every recipe in the pack and pulls its ingredients out of the kitchen around it."
+		"Build the counters and storage beside it and it becomes a proper kitchen, not a bench."
+	]
+	quest.32D67D7193264AC4.title: "&6A Kitchen That Cooks Itself"
+	quest.33023B6C37DF35C5.quest_desc: [
+		"One block that holds a single item in enormous quantity, and shows you exactly how many you have at a glance."
+		"Build a wall of these instead of eighty chests you have to open one by one."
+	]
+	quest.33023B6C37DF35C5.quest_subtitle: "A Place for Everything"
+	quest.33023B6C37DF35C5.title: "Storage Drawers"
+	quest.33181867932074AE.quest_desc: [
+		"Put a casing under a press and something to press on below it. Iron sheets, plates, and every ingot that needs flattening comes out of this block."
+		"It is also how you turn a nugget of metal into a sheet without a hammer in your hand all day."
+	]
+	quest.33181867932074AE.title: "&6The Press"
+	quest.333C40036514B7B3.quest_desc: [
+		"Sit one on top of every fuel rod column. They slide down to slow the reaction and up to speed it, and they are the only brake you have."
+		"&eTip:&r build these before you fuel the reactor, not after."
+	]
+	quest.333C40036514B7B3.title: "&6Control Rods"
+	quest.3409E1C79B1FAAA2.quest_desc: [
+		"A funnel with opinions. It only takes the item you told it to take, which is the difference between a belt and a sorting system."
+		"Right-click it with an item to set the filter."
+	]
+	quest.3409E1C79B1FAAA2.title: "The Brass Funnel"
+	quest.342D320B96F78A3A.quest_desc: [
+		"Industry is only half the job. The other half is everything actually getting where it needs to go, without your boots in the loop."
+		"This chapter is about movement: belts, arms, drawers and rails. Build all four and the factory runs while you sleep."
+	]
+	quest.342D320B96F78A3A.title: "&6Moving Things"
+	quest.34C5C6AE4E14711E.quest_desc: [
+		"One nugget. That is the whole trick — the alloy is one andesite and one nugget of iron or zinc, and nothing more."
+		"Zinc is the blue-grey ore down in the caves and it makes the alloy slightly cheaper, but iron works just as well."
+		"&eTip:&r turn ingots into nuggets on the crafting grid. Nine nuggets per ingot, and you will need hundreds."
+	]
+	quest.34C5C6AE4E14711E.title: "Nuggets"
+	quest.35A4C6AD314D5184.quest_desc: [
+		"Where the train stops. Place it beside the track, give it a name, and it becomes the anchor of a whole rail network."
+		"A station is also how you get a train to assemble in the first place."
+	]
+	quest.35A4C6AD314D5184.title: "A Place to Stop"
+	quest.3616773024130470.quest_desc: [
+		"A titan of fire and blackened metal at the bottom of a burning arena, and the hardest fight in this chapter."
+		"Fire resistance is not optional. Bring a bow for the phases you cannot reach him, and do not stand still."
+		"&eTip:&r his arena has pillars. Pillars are the only cover you get."
+	]
+	quest.3616773024130470.quest_subtitle: "Ignis, the Fire Titan"
+	quest.3616773024130470.title: "&6Ignis"
+	quest.365E768F3A419CF7.quest_desc: [
+		"An access port on the outside face for loading fuel, and a power tap for getting the electricity out. Both need to be part of the shell, not stuck on afterwards."
+		"The passive tap works on its own. The active one needs a redstone signal and pushes harder."
+	]
+	quest.365E768F3A419CF7.title: "Ports"
+	quest.36BDE1B285B9295B.quest_desc: [
+		"Point to point travel, any distance, once the frames are linked and the network has power."
+		"The last quality-of-life unlock in the pack, and the one that makes a scattered factory feel like one building."
+	]
+	quest.36BDE1B285B9295B.title: "&6Step Across the World"
+	quest.3734DD88CF9FF735.quest_desc: [
+		"Enough hot water under pressure, aimed at a piston, turns into serious power. A steam engine is the moment your little shop becomes a factory."
+		"It needs a heat source below and a tank of water feeding it. Keep the boiler full — a dry steam engine is an unhappy steam engine."
+		"&eTip:&r hold a wrench on your machines to see what a block affects. Nothing here is fragile, so experiment."
+	]
+	quest.3734DD88CF9FF735.title: "&6Steam"
+	quest.37412FCA67DC8C58.quest_desc: [
+		"The workshop made you rich. Something under this world noticed."
+		"This chapter is not engineering. These are fights: enormous things in burning arenas and drowned temples, and they do not want your machines."
+		"Come armed, armoured and with somewhere to run to. Every quest here can wait until you are ready."
+	]
+	quest.37412FCA67DC8C58.title: "&6Something Woke Up"
+	quest.3999735CF8FFC0AA.quest_desc: [
+		"The frame is the reactor. Build it as a large hollow ring — casing all around, hollow in the middle — with the controller and ports on the outside."
+		"Bigger ring, more power. There is a size limit and the controller will tell you if you have gone past it."
+	]
+	quest.3999735CF8FFC0AA.title: "&6The Ring"
+	quest.3A2E45D4619866CC.quest_desc: [
+		"The fission reactor's spent fuel is not rubbish. Reprocess it and you get polonium — the gateway to antimatter and deeply unpleasant to be near."
+		"&eTip:&r it is radioactive. Store it in a shielded tank, not in your inventory."
+	]
+	quest.3A2E45D4619866CC.quest_subtitle: "Tier Seven - Antimatter"
+	quest.3A2E45D4619866CC.title: "&6Polonium"
+	quest.3A951BAD6C4997B4.quest_desc: [
+		"The block that shows you the numbers: how much stress the network is using, how much it can make, and how close you are to the limit."
+		"Place it anywhere on a shaft and right-click it. This single block will save you more time than any machine you own."
+		"&eTip:&r when the bar goes red, add another water wheel or build a bigger engine. Do not add more machines."
+	]
+	quest.3A951BAD6C4997B4.title: "&6The Stressometer"
+	quest.3B6BB3278B6911F7.quest_desc: [
+		"A single-item shelf that sits beside a belt or under an arm. Machines and arms place items on it without needing a whole chest."
+		"It is also how you hold an item still for a press or a fan to work on."
+	]
+	quest.3B6BB3278B6911F7.title: "The Depot"
+	quest.3CA2396109D7FB32.quest_desc: [
+		"The last piece. Write your patterns here, then ask the network for anything in them and watch it assemble itself."
+		"Start with the parts you are always short of: casings, processors, plates."
+	]
+	quest.3CA2396109D7FB32.title: "&6Crafting Terminal"
+	quest.3CBF8CFF213620A7.quest_desc: [
+		"The end of the ladder. Antimatter is made in a machine the size of a building that accelerates polonium until it does something physics should not allow."
+		"Everything else in this mod feels small afterwards. Ore tripling, free power, teleportation — all of it becomes a matter of having enough."
+		"&eTip:&r do not touch it. It is worse than polonium in every way."
+	]
+	quest.3CBF8CFF213620A7.title: "&6Antimatter"
+	quest.3D2FF433C8AA31D2.quest_desc: [
+		"A second, much more serious reactor. Casing on every face, fuel assemblies inside, control rods on the roof."
+		"It splits atoms instead of burning yellow metal — a different order of power and a different order of dangerous."
+		"&eTip:&r build it somewhere you do not mind losing, and read the next three pages before switching it on."
+	]
+	quest.3D2FF433C8AA31D2.quest_subtitle: "Tier Four - Fission"
+	quest.3D2FF433C8AA31D2.title: "&6Fission Casing"
+	quest.3D671668AECF7A0E.quest_desc: [
+		"Andesite is the grey, speckled stone in big patches near the surface, and it is the backbone of everything you are about to build."
+		"Mine it with any pickaxe. You will want a chest of it, not a stack."
+		"&eTip:&r if you cannot find a patch, dig down to the stone layer and look for the grey that is not smooth stone."
+	]
+	quest.3D671668AECF7A0E.quest_subtitle: "Where Alloy Comes From"
+	quest.3D671668AECF7A0E.title: "Gather Andesite"
+	quest.3E52BE463ACD9162.quest_desc: [
+		"Fluid pipes. Water into the electrolytic separator, steam out of the reactor, brine into the crystalliser."
+		"Like all pipes they join to each other automatically when placed side by side."
+	]
+	quest.3E52BE463ACD9162.title: "Mechanical Pipe (Fluids)"
+	quest.3ECA2B06AB79694C.quest_desc: [
+		"Mekanism makes power by being clever. This does it by being enormous."
+		"An Extreme Reactors build is one block at a time: you make the parts, then you make a shell out of them, then you put something radioactive inside and stand back."
+		"&eTip:&r the Extreme Wrench in this mod's own recipes assembles and disassembles reactor parts without breaking them."
+	]
+	quest.3ECA2B06AB79694C.title: "&6Yellorium"
+	quest.3FC127C4DA7DA16B.quest_desc: [
+		"Free power, quietly, as long as the sun is up. It gives less than a burning generator and nothing at night — but it asks for nothing either."
+		"A row of these on a roof will happily idle your first machines forever."
+	]
+	quest.3FC127C4DA7DA16B.quest_subtitle: "Keeping the Lights On"
+	quest.3FC127C4DA7DA16B.title: "Sunlight, Bottled"
+	quest.40D355371CA4DA7D.quest_desc: [
+		"Wood gets you a few blocks of dirt. Stone gets you iron, and iron is where the workshop starts paying attention."
+		"Wooden tools are for getting stone tools. Do not get attached."
+	]
+	quest.40D355371CA4DA7D.title: "Stone, Not Wood"
+	quest.41D1C9985F8982C6.quest_desc: [
+		"Where the processors are made. Put a press in one slot and the raw materials in the others, and it stamps out a processor."
+		"It needs no power of its own — it takes the press and the materials and turns a crank."
+		"&eTip:&r silicon comes from sand. Redstone and gold make logic processors. Gold and diamond make calculation. Whatever you make, make it by the dozen."
+	]
+	quest.41D1C9985F8982C6.title: "&6The Inscriber"
+	quest.41EF08CD46547BB5.quest_desc: [
+		"Drop one in a stream and it turns on its own. That turning is your first power: slow, patient, free."
+		"A large water wheel does more work than a small one, and a few of them on a shared shaft will run a whole workshop."
+	]
+	quest.41EF08CD46547BB5.title: "&6Turning Water Into Work"
+	quest.41F9210CB41CC0C8.quest_desc: [
+		"Nine of them side by side become an automatic crafting bench. Feed items in, set the pattern, and it builds while you are elsewhere."
+		"This is where a workshop stops being a place you stand in and starts being a place that runs."
+	]
+	quest.41F9210CB41CC0C8.title: "&6A Crafting Bench That Works Alone"
+	quest.4253A8E674F525C4.quest_desc: [
+		"The postbox, and the cleverest block in the pack. Give one a name, give another the same name, and any package thrown to one arrives at the other."
+		"No belts between them. No wire. They can be a thousand blocks apart, or in another dimension entirely."
+		"&eTip:&r the address goes in the frogport's own interface. Two ports with the same address are the same mailbox."
+	]
+	quest.4253A8E674F525C4.title: "&6The Frogport"
+	quest.42D19D92BB4A8013.quest_desc: [
+		"Everything in Create explains itself. Hover any Create item in your inventory and press &eW&r to open its Ponder scene — a tiny animated lesson showing exactly how the block works."
+		"Do this before you build anything with moving parts. It is the best tutorial in the pack and it is built into the game."
+		"&eTip:&r the Wrench is your other teacher. Hold it on a block to see what it changes."
+	]
+	quest.42D19D92BB4A8013.quest_subtitle: "Where to Learn Each Mod"
+	quest.42D19D92BB4A8013.title: "&6Create: Press W"
+	quest.42E267E2AF20A4E4.quest_desc: [
+		"Coolant goes in here as a fluid, not as an item. Pipe it from a tank and keep the tank full."
+		"A reactor with nothing in the coolant ports does not idle politely. It heats up."
+	]
+	quest.42E267E2AF20A4E4.quest_subtitle: "Keeping It Cool"
+	quest.42E267E2AF20A4E4.title: "Coolant In"
+	quest.435E0AC457EB6951.quest_desc: [
+		"Steel wrapped around a frame. It is the block that says \"this is a factory now\" — every serious machine in the world is built on steel casing."
+		"You will make these by the stack. Automate the steel line before you build anything bigger, or you'll spend your life in front of an infuser."
+	]
+	quest.435E0AC457EB6951.title: "&6Steel Casing"
+	quest.43FB04AF3F59415C.quest_desc: [
+		"A big storage unit for the crafting CPU. The unit needs somewhere to hold everything it is working on, and the bigger the job the more it needs."
+		"Add one before you try to craft a machine that needs forty sub-crafts."
+	]
+	quest.43FB04AF3F59415C.title: "A Bigger CPU"
+	quest.447D8069E6F6FE30.quest_desc: [
+		"A panel that shows what the network is currently making, in order, with progress bars."
+		"Stick it on the wall next to your terminal. It is the difference between owning a factory and understanding one."
+	]
+	quest.447D8069E6F6FE30.title: "&6The Crafting Monitor"
+	quest.44CF083A0956C2BA.quest_desc: [
+		"Magic needs fuel. A source jar holds it, and the purple liquid inside refills from flowers, farms and other living things nearby."
+		"Place a few and keep them topped up — a spell with no source is just a stick waggle."
+	]
+	quest.44CF083A0956C2BA.quest_subtitle: "Tier Two - Source"
+	quest.44CF083A0956C2BA.title: "&6Jars of Source"
+	quest.4592156D4B4847F5.quest_desc: [
+		"Desh built into a bigger engine and a stronger hull. The tier two rocket leaves the Moon behind and points at Mars."
+		"Take an oxygen distributor with you. The Moon has air in tanks; Mars has almost nothing at all."
+		"&eTip:&r bring a desh tank and fill it before launch. Running dry halfway is a very long fall."
+	]
+	quest.4592156D4B4847F5.title: "&6Next Stop: Mars"
+	quest.46628E838DF061CA.quest_desc: [
+		"Iron is the first metal the workshop respects. Three ingots gets you a shield, a bucket and the start of something bigger."
+		"Smelt it in a furnace over coal, and keep a stack aside — the furnaces to come will eat coal by the crate."
+		"From here the book splits into chapters. Follow the main line or wander; nothing is locked behind a wall you cannot climb."
+	]
+	quest.46628E838DF061CA.title: "&6The First Ingot"
+	quest.46ADB88BD3715644.quest_desc: [
+		"The spinning shaft at the centre, and the bearing that holds it at the top."
+		"Bigger turbines want more rotor and more blades. Height is free power here."
+	]
+	quest.46ADB88BD3715644.title: "The Rotor"
+	quest.472756F43723B1E1.quest_desc: [
+		"A blue-green ore that only exists out here, sitting in the grey rock under an unreasonable number of craters."
+		"Bring a drill or a good pickaxe and a light. The dark side really is dark."
+	]
+	quest.472756F43723B1E1.quest_subtitle: "The Moon"
+	quest.472756F43723B1E1.title: "Moon Desh Ore"
+	quest.47621139C9C3699E.quest_desc: [
+		"The brain. It sets how much channel capacity the network has, and every cable carries that capacity outward."
+		"Build it out in the open — it needs a free face for every side you connect."
+	]
+	quest.47621139C9C3699E.title: "&6The ME Controller"
+	quest.478D1B71571097E0.quest_desc: [
+		"The most important item in the pack and the one nobody makes soon enough. It rotates blocks, dismantles them intact, and picks up what a machine is holding."
+		"Right-click a block to rotate it. Sneak-right-click to take it apart without breaking it."
+		"&eTip:&r hold it and look at a block to see what it will do before you commit."
+	]
+	quest.478D1B71571097E0.quest_subtitle: "Tools of the Trade"
+	quest.478D1B71571097E0.title: "&6The Wrench"
+	quest.48CFDC822DEE7CF3.quest_desc: [
+		"The columns that hold the fuel. They stand inside the casing and the reactor will not run without them."
+		"More assemblies means more heat and more output. Start with one."
+	]
+	quest.48CFDC822DEE7CF3.title: "Fuel Assemblies"
+	quest.48F086F47BECD904.quest_desc: [
+		"Put an ingredient on a pedestal, place this above it, and wait. The chamber slowly turns ordinary things into arcane ones."
+		"It is slow by design. Build two."
+	]
+	quest.48F086F47BECD904.title: "The Imbuement Chamber"
+	quest.4AC9CEDD4063155D.quest_desc: [
+		"Turns used steam back into water so it can go round again. Without one you are hauling water forever."
+		"Put it at the top and pipe the water back to the reactor."
+	]
+	quest.4AC9CEDD4063155D.title: "Close the Loop"
+	quest.4ADBED87DC7037F1.quest_desc: [
+		"The crafting unit runs one pattern at a time. This lets it run several at once."
+		"Stack them into the CPU block and long chains stop taking five minutes and start taking five seconds."
+	]
+	quest.4ADBED87DC7037F1.quest_subtitle: "Automation, Advanced"
+	quest.4ADBED87DC7037F1.title: "Co-Processing"
+	quest.4AF97A9D0A5A095A.quest_desc: [
+		"Fills empty oxygen tanks so you can breathe on the surface. Oxygen comes from water — run it through an electrolyser and collect what bubbles off."
+		"Charge the suit from this before every trip. It will not warn you twice."
+	]
+	quest.4AF97A9D0A5A095A.title: "Tanks of Air"
+	quest.4B2F11AC068A1952.quest_desc: [
+		"Mekanism does not hand you a book, it hands you a puzzle. Every machine has a tiny button in its corner that explains only that machine — use it constantly."
+		"The one exception is the diesel engine line, which ships its own Engine Room Handbook. Take it when that chapter starts."
+	]
+	quest.4B2F11AC068A1952.title: "&6Mekanism: The Little Button"
+	quest.4B6F2D047146459C.quest_desc: [
+		"Roughly one crystal in five comes out of the ground already buzzing with stored energy. You can see it shimmer in your hand."
+		"Charged crystals are what the network needs for its more interesting parts — and later, to teleport yourself."
+		"&eTip:&r do not smelt them. Do not use them as building material. Put them in a chest marked for this exact purpose."
+	]
+	quest.4B6F2D047146459C.title: "Charged Certus"
+	quest.4EAC6DE7272DE71D.quest_desc: [
+		"The heart, and the block everything else is arranged around. It is not subtle and it does not want to be."
+		"Everything in this build is a ring of parts around this one block."
+	]
+	quest.4EAC6DE7272DE71D.title: "&6The Core"
+	quest.4F4E967763D5F40F.quest_desc: [
+		"A harder, stranger processor: the foundation of a machine that thinks instead of just filing."
+		"&eTip:&r do not start this tier until the rest of the network runs without you touching it."
+	]
+	quest.4F4E967763D5F40F.quest_subtitle: "The Quantum Tier"
+	quest.4F4E967763D5F40F.title: "&6Quantum Processor"
+	quest.4FC7B0AC3E5D86BB.quest_desc: [
+		"Fuel out the other side. Rods that have done their job are hotter and stranger than the ones that went in."
+		"&eTip:&r thorium rods last longer and are gentler. Uranium is for when you want the output."
+	]
+	quest.4FC7B0AC3E5D86BB.title: "&6Catching the Output"
+	quest.4FCE029A68DF444B.quest_desc: [
+		"The clever one. It sees a chest, a barrel or an entire drawer wall as if it were part of the network — searchable from your terminal, without anything moving."
+		"&eTip:&r put one on every drawer wall you already built. It saves rebuilding anything."
+	]
+	quest.4FCE029A68DF444B.title: "&6Storage Bus"
+	quest.4FDFD947FB36F5A7.quest_desc: [
+		"The first machine worth building. It presses a paste — redstone, carbon, diamonds, fungus — into an ingot and comes out with something better."
+		"Everything in the next three chapters assumes you own one of these."
+	]
+	quest.4FDFD947FB36F5A7.quest_subtitle: "The Infuser Line"
+	quest.4FDFD947FB36F5A7.title: "&6Metallurgic Infuser"
+	quest.5114E326E244C8CF.quest_desc: [
+		"Your brake pedal, and the most important block in the build. They sit on the roof and they are the only thing stopping the reactor melting itself."
+		"Set them high before you start it. Raise the rods to cool, lower them to run hotter."
+		"&eTip:&r if the temperature climbs and will not stop, raise every rod to the top and walk away."
+	]
+	quest.5114E326E244C8CF.title: "&6Control Rods"
+	quest.51F1FECDF4DA4393.quest_desc: [
+		"The strangest machine in the pack. It lifts a chunk of the world, blocks and all, into a storage cell — and puts it back somewhere else."
+		"Build two rings of pylons, an IO port in each, and swap entire buildings between them."
+		"&eTip:&r test it on a shed first. Everyone tests it on a shed first."
+	]
+	quest.51F1FECDF4DA4393.title: "&6Moving the World Itself"
+	quest.522AF494CF505BE9.quest_desc: [
+		"A yellow ore found deep and rarely seen near the surface. It fuels something much bigger than a generator."
+		"Bring it up by the stack — a reactor is measured in hundreds of ingots, and the pipes you just built are what feeds it."
+	]
+	quest.522AF494CF505BE9.quest_subtitle: "Tier Three - The Big Reactor"
+	quest.522AF494CF505BE9.title: "Yellorium"
+	quest.523F02DFB1F504FA.quest_desc: [
+		"A burner and a nozzle. Point it down and it pushes up — that is the whole secret of flight here."
+		"It eats solid fuel, so a chest of coal aboard is as important as the engine itself."
+	]
+	quest.523F02DFB1F504FA.title: "&6The Thruster"
+	quest.533BC348116CCD76.quest_desc: [
+		"So you signed on. Good. The machines in this world do not build themselves, and there is a great deal of work to be done."
+		"This book is a path, not a fence. Follow it as far as you like, then wander off and build whatever you want. Nothing here is a rule."
+		"Twelve chapters await, from your first wooden pickaxe to a fusion reactor and the four things that live in the dark. Read the next two pages before you start swinging."
+	]
+	quest.533BC348116CCD76.title: "&6The Workshop Awaits"
+	quest.535779E587864C95.quest_desc: [
+		"The smarter casing. Brass blocks do things andesite ones never manage: they filter, they sort, they think."
+		"Once you are building with brass you have left the hand-tool stage behind."
+	]
+	quest.535779E587864C95.title: "Brass Casing"
+	quest.54ECD5EEA704F76F.quest_desc: [
+		"The tiny fuel capsule the lasers crush. Cheap, and consumed constantly once the reactor runs."
+		"Keep a stack in the reactor's hopper and forget about it."
+	]
+	quest.54ECD5EEA704F76F.title: "The Hohlraum"
+	quest.5519A0F179C5D324.quest_desc: [
+		"Steam in through a fluid port, power out through a power tap, and a controller to read the whole thing."
+		"Right-click it: it shows the rotor speed and flow. Wrong numbers mean the blades and the steam are out of step, and it tells you which way."
+	]
+	quest.5519A0F179C5D324.title: "&6The Turbine Controller"
+	quest.5594DF2F664373D3.quest_desc: [
+		"A block that wails when the reactor starts going wrong. Put it in your base, not on the reactor, so you hear it."
+		"The difference between an incident and a disaster is usually thirty seconds of warning."
+	]
+	quest.5594DF2F664373D3.title: "&6The Alarm"
+	quest.56695083ABF6E8F7.quest_desc: [
+		"A stand that holds an item while a ritual works on it. Every powerful thing in this school is assembled around these."
+		"Build four; the late-game is mostly pedestals in a circle."
+	]
+	quest.56695083ABF6E8F7.title: "Arcane Pedestals"
+	quest.5761CE93F8BBA14E.quest_desc: [
+		"Gold-bright and genuinely valuable. Imperium essence crafts seeds for diamond, emerald and worse."
+		"It also makes the watering cans and growth accelerators that speed everything else up."
+	]
+	quest.5761CE93F8BBA14E.title: "&6Imperium"
+	quest.581960C2C10245E4.quest_desc: [
+		"Quests open as you finish the ones before them. Lines on the page are requirements, not suggestions."
+		"You can follow one branch at a time or bounce between them. Nothing here expires and nothing is missable."
+	]
+	quest.581960C2C10245E4.quest_subtitle: "How This Book Works"
+	quest.581960C2C10245E4.title: "Reading the Book"
+	quest.5A3284283DC69A52.quest_desc: [
+		"The first alloy, and the one every tier above is built on. Iron, enriched with carbon, then pressed with redstone in your infuser."
+		"It is the currency of Mekanism upgrades: everything from an Advanced pipe to an Elite machine costs some."
+		"&eTip:&r hover it in JEI and press R if the infuser will not take your layout — the infusion type matters, not just the ingredient."
+	]
+	quest.5A3284283DC69A52.quest_subtitle: "&6The Alloy Ladder"
+	quest.5A3284283DC69A52.title: "&6Infused Alloy"
+	quest.5A3B31B64C05EFF9.quest_desc: [
+		"Opens a package and puts its contents into the inventory beside it. The other end of the journey."
+		"Chain a packager, a frogport and a re-packager and you have a working postal route between two bases."
+	]
+	quest.5A3B31B64C05EFF9.title: "The Re-Packager"
+	quest.5BCF47432EECAF25.quest_desc: [
+		"Four seeds and four of the green essence make the next tier up. Then four of those make the tier after that."
+		"Each step is a farm of its own. Build them in a row and let the whole ladder run."
+	]
+	quest.5BCF47432EECAF25.quest_subtitle: "The Essence Ladder"
+	quest.5BCF47432EECAF25.title: "Prudentium"
+	quest.5C06C836C8F95CC4.quest_desc: [
+		"Pale blue crystal found two ways, and you need both."
+		"&eIn the ground:&r certus ore hides in ordinary stone, deepest between y -20 and y 40. Mining it drops crystals, not ore."
+		"&eIn the sky:&r cracks in the same stone hold a &ebudding&r block that grows fresh crystals forever — the only renewable source. Look for the glowing blue growths inside caves."
+		"&eTip:&r a crystal seed on a budding block, slowly, honestly, becomes more crystals. That is the farm."
+	]
+	quest.5C06C836C8F95CC4.quest_subtitle: "Where the Quartz Grows"
+	quest.5C06C836C8F95CC4.title: "&6Finding Certus Quartz"
+	quest.5C66AC991ACE722C.quest_desc: ["Ore in, two dust out. Doubles everything you mine, forever, with no input from you at all.", "Feed it through a hopper and forget it exists."]
+	quest.5C66AC991ACE722C.quest_subtitle: "First Machines"
+	quest.5C66AC991ACE722C.title: "&6The Crusher"
+	quest.5CDF31CA2FBAF0C6.quest_desc: [
+		"A car with controls, a station to leave from and a schedule to obey. Assemble it on the track and the world gets very small, very fast."
+		"Point it at a second station across the map and let it carry your ore home. Every long haul you no longer walk is hours back in the workshop."
+		"&eTip:&r trains need a driver once, then they drive themselves forever on a schedule."
+	]
+	quest.5CDF31CA2FBAF0C6.title: "&6The First Train"
+	quest.5CF28FC0916494C6.quest_desc: [
+		"The paper that gives a train orders. Hold it in hand to set a route, then hang it on the train and the train obeys forever."
+		"A train with a schedule needs no driver. This is the piece most people never discover."
+	]
+	quest.5CF28FC0916494C6.title: "&6The Schedule"
+	quest.5DB16F60BD91DE96.quest_desc: ["Enormous red trees, wet ground, and wood that takes a very long time to chop down.", "Redwood is the best building timber in this world. Worth the walk."]
+	quest.5DB16F60BD91DE96.title: "&6The Redwood Grove"
+	quest.5DD85DFCF9691F5B.quest_desc: [
+		"A terminal that crafts for you, and a network that remembers where everything is. You will never open a chest again."
+		"Ask for four brass casings and the network pulls the metals, runs the patterns and hands you the casings. That is what all this was for."
+		"&eTip:&r build one pattern per item you use constantly. Ten good patterns beat a hundred bad ones."
+	]
+	quest.5DD85DFCF9691F5B.title: "&6Everything, Anywhere"
+	quest.5DECAC4926805BDD.quest_desc: [
+		"A small cogwheel and a large one turn at different speeds. Meeting them together halves or doubles the rotation — that is how you trade speed for stress, and back again."
+		"Faster machines often use less stress per item made, but demand more capacity to run at all."
+	]
+	quest.5DECAC4926805BDD.title: "Speed, Halved and Doubled"
+	quest.5E3FB657227CE7A6.quest_desc: [
+		"A machine that crafts by itself when the network asks it to. Place it next to a molecular assembler and the pair becomes a working crafting bench."
+		"It is the first half of automation. The patterns come next."
+	]
+	quest.5E3FB657227CE7A6.title: "The Assembler"
+	quest.5E9F27A3483B426A.quest_desc: [
+		"Deuterium and tritium combined — what actually burns, and hot enough that the reactor needs no external heat."
+		"Combine them in a chemical infuser and pump the result in with your Elite pipes."
+	]
+	quest.5E9F27A3483B426A.title: "&6D-T Fuel"
+	quest.5F9EAE050AC4E3ED.quest_desc: [
+		"Where your items actually live. Each slot takes a storage cell, and a bigger cell holds a truly unreasonable amount."
+		"Four cells to start. Grow the drive, not the walls."
+	]
+	quest.5F9EAE050AC4E3ED.title: "The Storage Drive"
+	quest.6018C66D7C7B9E42.quest_desc: ["Smelted into ingots, desh is the metal of everything stronger than steel: engines, tanks, hull plating.", "Every planet from here on is gated behind it."]
+	quest.6018C66D7C7B9E42.title: "&6Desh"
+	quest.605BB75F0D4221CD.quest_desc: [
+		"The item list beside your inventory holds every recipe in this pack, and there are thousands of them."
+		"Hover an item and press &eR&r for how to make it, and &eU&r for what it is used in. This one habit will save you hours."
+		"When a quest names a machine part you have never heard of, look it up there before building anything."
+	]
+	quest.605BB75F0D4221CD.title: "&6Know Your Recipes"
+	quest.6075E8667F33F83B.quest_desc: ["Gas pipes, and the ones you will lay the most of. Oxygen, hydrogen, ethylene, polonium — none of it moves without these."]
+	quest.6075E8667F33F83B.title: "Pressurized Tube (Gases)"
+	quest.60841ADF2A502E90.quest_desc: [
+		"The terminal, untethered. Walk anywhere in range and the whole network is in your pocket."
+		"It needs a wireless access point on the network and a battery inside the terminal."
+	]
+	quest.60841ADF2A502E90.quest_subtitle: "Wireless"
+	quest.60841ADF2A502E90.title: "&6The Terminal in Your Pocket"
+	quest.615752E65F0C6A03.quest_desc: [
+		"Mekanism does everything slowly at first and then, all at once, does everything at a scale that is frankly rude."
+		"It begins with a soft orange metal that is under your feet and you have been walking past it for hours."
+	]
+	quest.615752E65F0C6A03.title: "&6Osmium"
+	quest.61C94F769F55767B.quest_desc: [
+		"Andesite plus a nugget, shapeless, in any crafting grid. That is andesite alloy: the single most used material in this pack."
+		"Later you can mix it in a basin in bulk and stop doing it by hand, but the crafting table recipe never stops working."
+		"&eTip:&r craft a stack of alloy before you start building. Running back for more every four blocks is how projects die."
+	]
+	quest.61C94F769F55767B.title: "&6Make Andesite Alloy"
+	quest.61D40C7AE7AA31C3.quest_desc: [
+		"Supremium is the top of the ladder: the essence that grows seeds for things you should not be able to farm at all."
+		"With a bank of these crops, ore stops being something you dig. It becomes something you harvest."
+		"&eTip:&r grow what the factory eats. Iron, gold and redstone seeds will out-earn any mine you own."
+	]
+	quest.61D40C7AE7AA31C3.title: "&6A Farm That Feeds the Factory"
+	quest.63225BAD6D9094C0.quest_desc: [
+		"Every machine in Create needs two things: rotation, and the ability to afford it. The cost is called &estress&r, measured in SU."
+		"A power source makes a fixed amount of stress capacity. Each machine you connect uses some of it. Add more machines than you have capacity and everything slows to a crawl and then stops — that is the most common Create problem there is."
+		"&eTip:&r a machine that runs slower than it should is almost always a stress problem, not a speed problem."
+	]
+	quest.63225BAD6D9094C0.quest_subtitle: "&6Stress, Speed and SU"
+	quest.63225BAD6D9094C0.title: "&6What SU Means"
+	quest.63861D9C5625FC79.quest_desc: [
+		"Cardboard, made by pressing a log with a mechanical press. Boxes are folded from it, and a box holds whatever you put in it."
+		"Packages stack, survive being dropped, and can be thrown. They are also the only thing a frogport will deliver."
+	]
+	quest.63861D9C5625FC79.title: "Cardboard and Boxes"
+	quest.6388E9DE1CC97D9C.quest_desc: [
+		"Reinforced Alloy. The pipes now move more per tick than most machines can use, which is exactly where you want to be."
+		"Run an Elite line between your reactor and your turbine and stop watching the throughput bar crawl."
+	]
+	quest.6388E9DE1CC97D9C.title: "&6Elite Tier"
+	quest.648555FEB6E5FDF5.quest_desc: [
+		"A reactor makes heat; a turbine makes power. Build it as a tall hollow cylinder of housing, open at the top for the steam to vent."
+		"Height is free output. Build it as tall as you can stand to look at."
+	]
+	quest.648555FEB6E5FDF5.quest_subtitle: "The Turbine"
+	quest.648555FEB6E5FDF5.title: "&6Turbine Housing"
+	quest.64BB1BFD202EF18B.quest_desc: [
+		"The endgame trick: a second, separate network that does one small job and talks to the main one through a single cable."
+		"It is how people wire forty machines without ever losing track of which cable does what. Small networks, each doing one thing, all reporting to the big one."
+		"&eTip:&r a sub-network with no controller is perfectly legal as long as it stays under eight channels."
+	]
+	quest.64BB1BFD202EF18B.title: "&6Sub-Networks"
+	quest.64EC7D8C264C3374.quest_desc: ["A pilot's desk. Modules go into it, and what it controls depends on which ones you fit.", "Without one of these your ship is a very fast brick."]
+	quest.64EC7D8C264C3374.quest_subtitle: "Steering"
+	quest.64EC7D8C264C3374.title: "The Pilot's Desk"
+	quest.64ED24E3EDF4745B.quest_desc: [
+		"The frame that holds the shape of the reactor together. The shell has to be complete before it will run at all."
+		"&eTip:&r take the Reactor Blueprint item from this mod's recipes — it shows you the layout instead of describing it."
+	]
+	quest.64ED24E3EDF4745B.title: "Frame and Shell"
+	quest.6629127E445018B6.quest_desc: [
+		"Metal that stays warm for hours after it leaves the forge. Every piece of endgame armour in this world is built on it."
+		"It takes a smithing template and a piece of netherite gear to actually wear it."
+	]
+	quest.6629127E445018B6.title: "Ignitium"
+	quest.675997773171703A.quest_desc: [
+		"The column at the centre, running floor to ceiling. Bearing at the base, shaft up the middle, blades stacked along it."
+		"Every blade you add catches more steam. Every shaft you add gives the blades somewhere to sit."
+	]
+	quest.675997773171703A.title: "Rotor, Shaft and Blades"
+	quest.67A069D52E1CA589.quest_desc: [
+		"Cyanite in, blutonium out. Blutonium is a far hotter fuel than yellorium and the reason a mature reactor setup never really runs out."
+		"Fill the reprocessor, walk away, come back to a chest of fuel you did not have to mine."
+	]
+	quest.67A069D52E1CA589.title: "Blutonium"
+	quest.6858370887589798.quest_desc: [
+		"A storage network that works over distance and across dimensions. Drives in the array, a dashboard to read them, importers and exporters to move things in and out."
+		"Mekanism's answer to the AE2 network in the main line. Both work; this one looks like plumbing."
+	]
+	quest.6858370887589798.title: "QIO Storage"
+	quest.688D3DADBE50BA8D.quest_desc: [
+		"A proper hive that holds more bees and keeps them working. Set it among flowers and they will fill it themselves."
+		"Catch the ones you want with a cage — some of the useful bees only appear in very specific places."
+	]
+	quest.688D3DADBE50BA8D.quest_subtitle: "The Hive"
+	quest.688D3DADBE50BA8D.title: "&6The Beehive"
+	quest.690C6FF199F783A8.quest_desc: [
+		"The crafting unit of the quantum computer. It runs more patterns at once than the assembler bank ever could, and runs them faster."
+		"Build the structure around it — it will not work alone."
+	]
+	quest.690C6FF199F783A8.title: "The Quantum Crafter"
+	quest.69564C4238C70C5B.quest_desc: [
+		"You have a factory that produces, and drawers that hold. Neither of them knows what the other is doing."
+		"This chapter builds a network: every item in one place, searchable by name, and machines that fetch their own ingredients."
+		"It is the longest chapter in the book. Take it in order — each page assumes the one before it."
+	]
+	quest.69564C4238C70C5B.title: "&6Certus Quartz"
+	quest.69F0FF60CEF8CA4F.quest_desc: [
+		"Stick one against a chest and the network can pull things out of it. Against a machine and it can pull out what the machine made."
+		"This is how a factory joins the network. One bus per chest is all it takes."
+	]
+	quest.69F0FF60CEF8CA4F.quest_subtitle: "Automation, the Basics"
+	quest.69F0FF60CEF8CA4F.title: "Import Bus"
+	quest.6A96E396A4CB3573.quest_desc: [
+		"The workshop runs on coal and copper. There is another way to do things in this world, and it runs on paper, purple light and a kind of energy called source."
+		"It looks like superstition and it works like engineering. Start with the book."
+	]
+	quest.6A96E396A4CB3573.title: "&6A Book That Bites Back"
+	quest.6BDB33A79E9F97AA.quest_desc: [
+		"Rod in, coolant flowing, alarm wired up, and you standing outside the blast radius in a full suit."
+		"It is the only machine in this pack that can remove the landscape if you get it wrong. Which is, honestly, half the appeal."
+		"&eTip:&r build it a long way from your house. Screenshots of other people's mistakes are everywhere."
+	]
+	quest.6BDB33A79E9F97AA.title: "&6Critical"
+	quest.6CDC96BFEBA1282B.quest_desc: [
+		"The second tier. Infused Alloy plus the basic pipe, and suddenly a network can keep up with a machine running at full speed."
+		"This is the tier to reach before you build anything involving a reactor."
+	]
+	quest.6CDC96BFEBA1282B.title: "&6Advanced Tier"
+	quest.6D95207240E56CFE.quest_desc: [
+		"Where the fuel goes. One rod is a slow reactor; a grid of them is a fast one, and a fast one is a hot one."
+		"Start with a single rod and learn what the controller is telling you before you add more."
+	]
+	quest.6D95207240E56CFE.title: "&6The Uranium Rod"
+	quest.6DB928E4631FD409.quest_desc: [
+		"Two rings, two link chambers, and a pair of entangled singularities: the network can now extend into another dimension."
+		"Put one ring in your base and one on the Moon, and the terminal in your pocket sees both."
+		"&eTip:&r the two singularities must be paired first — throw them together, then split them and keep one for each ring."
+	]
+	quest.6DB928E4631FD409.quest_subtitle: "Across the World"
+	quest.6DB928E4631FD409.title: "&6The Quantum Network Bridge"
+	quest.6DF0CE79389935B4.quest_desc: [
+		"A pot that actually cooks: stews, soups and meals that restore far more than any raw crop."
+		"The workshop runs better when the workers have eaten. This is not a metaphor in this pack."
+	]
+	quest.6DF0CE79389935B4.quest_subtitle: "The Kitchen"
+	quest.6DF0CE79389935B4.title: "The Cooking Pot"
+	quest.6F5B5605120EC1BB.quest_desc: [
+		"Fill it, close it, and switch it on. Heat climbs, power pours out, and the whole thing starts turning yellow metal into electricity at a rate that will surprise you."
+		"&eTip:&r watch the heat for the first ten minutes. If it climbs without stopping, raise every control rod to the top."
+	]
+	quest.6F5B5605120EC1BB.title: "&6Light It"
+	quest.719F89486BE3086C.quest_desc: [
+		"A stone in the workshop, a stone at the far edge of the map, and a scroll in your bag to get back."
+		"This is how the world stops being a set of trips and starts being a place you know."
+		"&eTip:&r name your waystones. A network of twelve stones called \"waystone\" is a network you cannot use."
+	]
+	quest.719F89486BE3086C.title: "&6Never Walking Home Again"
+	quest.730EF880963E0068.quest_desc: [
+		"There are four pipe families and picking the wrong one is the classic beginner mistake. They look identical and do completely different jobs."
+		"&eUniversal Cable&r carries electricity. &eMechanical Pipe&r carries fluids. &ePressurized Tube&r carries gases. &eLogistical Transporter&r carries items."
+		"The first tier of each is made from steel and glass — the only recipe you need to remember to get started."
+		"&eTip:&r a machine's port colour tells you what it wants. Blue is fluid, orange is gas, red is energy; the item side has no colour."
+	]
+	quest.730EF880963E0068.title: "&6The Four Pipe Families"
+	quest.73C66C87E6EED731.quest_desc: [
+		"The reactor's exhaust, and the reason people build the next section. It comes out of the same port as the power."
+		"Cyanite is not waste. It is the other half of the fuel cycle."
+	]
+	quest.73C66C87E6EED731.title: "Cyanite"
+	quest.7584F63E8C1FFA2F.quest_desc: [
+		"It guards a ruin at the edge of the End, and it does not sleep. The arena is full of things that explode."
+		"Clear the small ones first. Fighting it while the floor is moving is how people lose this fight."
+		"&eTip:&r its slam creates shockwaves. Jump when it lands, not before."
+	]
+	quest.7584F63E8C1FFA2F.quest_subtitle: "The Ender Guardian"
+	quest.7584F63E8C1FFA2F.title: "&6The Ender Guardian"
+	quest.75906DFA75E0348A.quest_desc: [
+		"Two spinning wheels eat ore, stone and old machines and spit out dust and gravel — more than the ore had in it."
+		"They only grind when something falls between them, so a chute and a belt above will keep them fed."
+	]
+	quest.75906DFA75E0348A.quest_subtitle: "Crush and Assemble"
+	quest.75906DFA75E0348A.title: "Crushing Wheels"
+	quest.766DA5644DEB7F9E.quest_desc: [
+		"Electricity. Runs from your generators into every machine, and unlike the other three it never clogs or fills up."
+		"&eTip:&r each machine has an internal buffer. Feed it more than it can take and the cable simply waits; nothing is wasted."
+	]
+	quest.766DA5644DEB7F9E.title: "Universal Cable (Power)"
+	quest.7689A09733F2E1AF.quest_desc: [
+		"Everything on this page feeds the rest of the chapter: alloy for the tiers, pipes to move what comes out, and machines to burn it."
+		"You are no longer a person with machines. You are the owner of a plant."
+		"&eTip:&r label your pipes. A wall of identical grey tubes is the single most common reason people rebuild an entire base."
+	]
+	quest.7689A09733F2E1AF.title: "&6A Working Plant"
+	quest.7748F03D74A034CE.quest_desc: [
+		"The other direction. Put it on a furnace and the network will keep that furnace fed, forever, from your storage."
+		"&eTip:&r give it a filter or it will empty your entire network into the first chest it finds."
+	]
+	quest.7748F03D74A034CE.title: "Export Bus"
+	quest.774F894E1BB803C6.quest_desc: ["Punch a tree, split it into planks, nail together a bench. Everything else starts here.", "&eTip:&r make two. One lives at home, one comes with you."]
+	quest.774F894E1BB803C6.quest_subtitle: "Your First Hour"
+	quest.774F894E1BB803C6.title: "The Bench"
+	quest.774FE8475F274B84.quest_desc: [
+		"Wings get you above the trees. This chapter gets you off the planet entirely — and there are four planets to visit."
+		"It starts, as all of it does, with a bench and a great deal of steel."
+	]
+	quest.774FE8475F274B84.title: "&6The Launch Bench"
+	quest.778294314C255D07.quest_desc: ["Violet wood from a forest of the same colour. Set the compass to jacaranda and follow it.", "Bring a boat. These forests tend to grow along water."]
+	quest.778294314C255D07.quest_subtitle: "Far Forests"
+	quest.778294314C255D07.title: "The Jacaranda Forest"
+	quest.784968AD03C6837D.quest_desc: [
+		"Flat blades stacked along the rotor, and what the steam actually pushes."
+		"&eTip:&r two blades per rotor segment is a sane starting ratio. The turbine's own interface tells you when the flow is wrong."
+	]
+	quest.784968AD03C6837D.title: "Blades"
+	quest.79567E7124B6C2DA.quest_desc: [
+		"Platinum beaten into a casing. Every engine part that gets hot is built on one of these."
+		"They are not cheap. Build the frames of your ship from cheaper blocks and only use these where the burners sit."
+	]
+	quest.79567E7124B6C2DA.title: "Platinum Casing"
+	quest.7963907C4E86B7D0.quest_desc: [
+		"Heat pipes, and the ones people never make. They carry temperature between a heat source and whatever needs warming."
+		"If a machine keeps reporting that it is too cold, this is the pipe that fixes it."
+	]
+	quest.7963907C4E86B7D0.title: "Thermodynamic Conductor (Heat)"
+	quest.7AB4209486914E87.quest_desc: [
+		"A second machine, its own shell, its own rules. Waste goes in one side, power feeds it, and fuel comes out the other."
+		"Build it the same way as the reactor: casing box, controller outside, waste injector and output port in the walls."
+	]
+	quest.7AB4209486914E87.quest_subtitle: "Waste Into Fuel"
+	quest.7AB4209486914E87.title: "&6The Reprocessor"
+	quest.7AD1793D6B2AE478.quest_desc: [
+		"Ingots, nuggets and blocks in one drawer, converting between them as you take them out. Saves three drawers per metal."
+		"Every serious storage wall has a row of these."
+	]
+	quest.7AD1793D6B2AE478.title: "One Drawer, Three Forms"
+	quest.7B942DCCB4813F6D.quest_desc: [
+		"A mechanical arm picks items off belts, depots and funnels and places them where you tell it. Two of them facing each other can run an entire production line."
+		"Give it a depot on each side and watch it shuffle items all day."
+	]
+	quest.7B942DCCB4813F6D.quest_subtitle: "Hands That Never Tire"
+	quest.7B942DCCB4813F6D.title: "&6The Mechanical Arm"
+	quest.7BEF0283F768ABC4.quest_desc: [
+		"Storage measured in millions of items per block. The drive wall you built earlier looks quaint now."
+		"&eTip:&r keep both networks. The old one is where you put things; this one is where you keep the things you never want to run out of."
+	]
+	quest.7BEF0283F768ABC4.title: "&6Millions, Per Block"
+	quest.7C2279A203864645.quest_desc: [
+		"A one-use ticket home, or to any stone you have seen. Handy for the trip you are not sure you are coming back from."
+		"Keep three in your bag at all times."
+	]
+	quest.7C2279A203864645.title: "Scrolls"
+	quest.7C38C3621A25461C.quest_desc: [
+		"Atomic Alloy, ultimate pipes, and the end of the pipe ladder. Nothing moves faster."
+		"At this point the bottleneck is always the machine, never the pipe — a good problem to have."
+		"&eTip:&r you do not need Ultimate everywhere. Put it on the three runs that carry real volume and leave the rest Elite."
+	]
+	quest.7C38C3621A25461C.title: "&6Ultimate Tier"
+	quest.7C637AE01A6DA1FB.quest_desc: [
+		"The block that folds items into a cardboard box. Feed it a chest of stuff, give it an address, and it produces a package with a label on it."
+		"Everything in this section is built on it. Packages are how items travel in this pack without a belt running the whole way."
+	]
+	quest.7C637AE01A6DA1FB.quest_subtitle: "Packages and Post"
+	quest.7C637AE01A6DA1FB.title: "&6The Packager"
+	quest.7D71FB3B2CB416EA.quest_desc: [
+		"There are six side chapters and none of them block the main line."
+		"&eMekanism&r runs from your first generator all the way to a fusion reactor. &eArs Nouveau&r is the magic school. &eMystical Harvest&r is the farm that feeds the factory."
+		"&eWilds and Waystones&r is exploration and fast travel. &eCataclysm&r is four enormous creatures that would prefer you did not visit."
+		"Dip into any of them the moment you are curious. They reward you in items the main line needs."
+	]
+	quest.7D71FB3B2CB416EA.title: "The Side Chapters"
+	quest.7E224C9EB602A56C.quest_desc: [
+		"Not everything worth building comes out of a machine. Some of it grows, and some of it hums."
+		"This chapter is the farm: essence crops that produce metal, bees that produce everything else, and a kitchen worth coming home to."
+	]
+	quest.7E224C9EB602A56C.title: "&6The Green Essence"
+	quest.7EC4374B06EE0E5F.quest_desc: ["Put it at the base of the rotor column. Without a bearing the turbine is a very tall ornament.", "One per turbine, dead centre."]
+	quest.7EC4374B06EE0E5F.title: "The Rotor Bearing"
+	quest.7EC9C60E4741DBA6.quest_desc: [
+		"Copper and zinc, melted together, become brass. Zinc is the shinier ore — look for the blue-grey stone in caves."
+		"Brass is the age's real currency: casings, hands, funnels, and every clever block in the pack is built from it."
+	]
+	quest.7EC9C60E4741DBA6.quest_subtitle: "Brass and Its Machine"
+	quest.7EC9C60E4741DBA6.title: "&6Brass"
+	quest.7F848749B03420EF.quest_desc: [
+		"The lever that decides how much of the engine you are using. Slot one into a control desk and you gain a throttle instead of an on-off switch."
+		"Throttle control is the difference between landing and arriving."
+	]
+	quest.7F848749B03420EF.title: "Throttle"
+	quest.7FB76EF27B2440EB.quest_desc: [
+		"An alloy made from a shattered singularity, and the casing for the quantum computer."
+		"The singularity is not farmable. You will need the reaction chamber and a great deal of power."
+	]
+	quest.7FB76EF27B2440EB.title: "Quantum Alloy"
+	reward_table.09FFA9401FD2FED8.title: "Beyond the World: Rewards"
+	reward_table.0C4772A7214B048B.title: "Ars Nouveau: Arcane Arts: Choice"
+	reward_table.0E8D137A2656F5B2.title: "Cataclysm: Choice"
+	reward_table.11E2FE3B1522D2FA.title: "Mystical Harvest: Rewards"
+	reward_table.13C8171CECC86E02.title: "The Sky Blueprint: Choice"
+	reward_table.15D97FB9ECE92E85.title: "Wilds and Waystones: Choice"
+	reward_table.23AD52765FB282F7.title: "Welcome to GreatCreate: Choice"
+	reward_table.28083C18A7196C1B.title: "Applied Science: Choice"
+	reward_table.28594EF47273CDFC.title: "Getting Started: Rewards"
+	reward_table.30764689D36A430D.title: "Getting Started: Choice"
+	reward_table.325377B9D31C6FCA.title: "Beyond the World: Choice"
+	reward_table.327C1DDE745AB0EE.title: "Ars Nouveau: Arcane Arts: Rewards"
+	reward_table.34F907EE2BBE1093.title: "Mystical Harvest: Choice"
+	reward_table.39B8C0B2F3F909F3.title: "Power and Industry: Choice"
+	reward_table.3D25ADAB963EFDD8.title: "Create Nuclear: Rewards"
+	reward_table.3D7D044D2E3571A3.title: "Create Nuclear: Choice"
+	reward_table.4553ACD5DD998CB8.title: "Mekanism: Tiers of Power: Rewards"
+	reward_table.483D3F58178C6F14.title: "Automation and Logistics: Rewards"
+	reward_table.4CACAFAEE8D12DE2.title: "Wilds and Waystones: Rewards"
+	reward_table.531AC193E3D7D338.title: "Cataclysm: Rewards"
+	reward_table.578428ECEA7A506D.title: "Extreme Reactors: Choice"
+	reward_table.595173755F122D2C.title: "Welcome to GreatCreate: Rewards"
+	reward_table.598EDB8764096E04.title: "Mekanism: Tiers of Power: Choice"
+	reward_table.6140E34916B15892.title: "Applied Science: Rewards"
+	reward_table.67C84753688D716C.title: "The Sky Blueprint: Rewards"
+	reward_table.6983CE851A08CE90.title: "Power and Industry: Rewards"
+	reward_table.6F205AB0D3110C9F.title: "Applied Science: Choice"
+	reward_table.7121F39F524ED665.title: "Mekanism: Tiers of Power: Choice"
+	reward_table.715904ED08F48E42.title: "Automation and Logistics: Choice"
+	reward_table.7F8DC31E89D63BC5.title: "Extreme Reactors: Rewards"
+	task.15010F554E20DC59.title: "visit the mekanism tab for more "
+}
