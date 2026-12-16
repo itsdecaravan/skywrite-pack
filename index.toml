@@ -1943,7 +1943,7 @@ metafile = true
 
 [[files]]
 file = "mods/crash-assistant.pw.toml"
-hash = "a4fc261260931f28bd822521ffa4082fb685cd79f1ae766d1407e9ca5be6a43e"
+hash = "8cb7ed61c9d40c9f60a3c7d360f7fba1e3902a75127a6377ce2f0733825982d0"
 metafile = true
 
 [[files]]
@@ -2048,7 +2048,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-easy-stock-ticker.pw.toml"
-hash = "56ead7b8c3151e4a13b73b3e8fa1e0cfeede0c1eeede7692d9d856660ab247f0"
+hash = "e6c3cc3b03f1ceb2c9496077f396f83c6f21f6b570533b236f52d27668238a40"
 metafile = true
 
 [[files]]
@@ -2298,7 +2298,7 @@ metafile = true
 
 [[files]]
 file = "mods/e4mc.pw.toml"
-hash = "8581b5c46647e8534b9eb2c8192da6e52db10523ad6399c4a75a51b0d3012e74"
+hash = "3f79fda72f0e113a9746cff11376e38fb2d21d9a9f6a411624bee72c0d1fa083"
 metafile = true
 
 [[files]]
