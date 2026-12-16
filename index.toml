@@ -658,7 +658,7 @@ hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
 
 [[files]]
 file = "config/create-server.toml"
-hash = "36216a05f3ed63106ba587c8c24ed6315385829e7f3dae695dcf545aba41a270"
+hash = "cbe92ba7305d4999f72a10704e125165c164075652ff14545182e9b151edd448"
 
 [[files]]
 file = "config/create_connected-common.toml"
@@ -895,10 +895,6 @@ hash = "f2fdac37f99ad4c9b886a9c29940fbea5c94bc46fe6ea9b0648a055daef735ba"
 [[files]]
 file = "config/cucumber-common.toml"
 hash = "cf18c79df34368f65795bbe5ab39a58be3c61527c1bb6185ac8a90946bedb272"
-
-[[files]]
-file = "config/cucumber-tags.json"
-hash = "7d8c010e493b24d65983d40d9b3b14ddcc324b7c6642bac391e088e913c558aa"
 
 [[files]]
 file = "config/curios-client.toml"
@@ -1565,10 +1561,6 @@ file = "config/mowziesmobs-common.toml"
 hash = "0bb285aebae71e1711258b0e80c49e9e23ea68b9c86386d192f2c9274aceff1e"
 
 [[files]]
-file = "config/mtsconfig.json"
-hash = "82c5a417fee873ac883a7852867f066804413a900cf6dc4166d66249d24c80c7"
-
-[[files]]
 file = "config/mysticalagradditions-common.toml"
 hash = "f2e58b537a0fc500633555d19641cbd3746dcc62eb6e3b4461e4af8b451607bb"
 
@@ -1626,7 +1618,7 @@ hash = "a719e4917f3fadb3246f42d3d85169a1d2729079cf04020e8b9fea5fd059d798"
 
 [[files]]
 file = "config/powergrid-server.toml"
-hash = "6d02d48b7ca791f6765da397d0c07e0ce3a936bf7571d0f6214605ae270cc712"
+hash = "5f599c3152055ffd12b338313fc16cb21e46733d63aad343a4079c9c149f4248"
 
 [[files]]
 file = "config/productivebees-client.toml"
@@ -1647,10 +1639,6 @@ hash = "9d3d854630fa12d6f4ddf124c00c0e0b3578c792bc97fde7b58df19fe09b5c47"
 [[files]]
 file = "config/relics.yaml"
 hash = "4411078ac8d2107482e0f717576b1d9e1fa6c0938d11135a2541f4d8c2518278"
-
-[[files]]
-file = "config/resourceful-config-web.json"
-hash = "d23ff7d2f7eb8c244e309597c3ab11e843a2db6195cb72b97e1179406107fe39"
 
 [[files]]
 file = "config/rightclickharvest.json5"
@@ -1783,10 +1771,6 @@ hash = "31e78df15ea394de05862d3b24c5031ea3eddf102cd117834f62acd3491314e6"
 [[files]]
 file = "config/voicechat/translations.properties"
 hash = "693643b1d393cbb3ea7f062afc4474fcd66e4036c4f8d7c056434979cbf512d1"
-
-[[files]]
-file = "config/voicechat/username-cache.json"
-hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"

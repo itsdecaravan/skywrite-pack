@@ -517,7 +517,7 @@ configVersion = 5
 		#.
 		#Solver MNA backend. The native backend can provide platform-specific acceleration which usually improves performance, however it isn't portable and needs a special binary which might not be available for all platforms. Java backend is portable and always available as fallback.
 		#Allowed Values: JAVA, NATIVE
-		solverBackend = "NATIVE"
+		solverBackend = "JAVA"
 
 	#.
 	#Resistance values for all devices
