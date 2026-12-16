@@ -2088,7 +2088,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-fluid.pw.toml"
-hash = "c923e2f3c07aa6bb733ecbfdeb40ebcc5706dc24fe57d3f96bdbf0008899e7b7"
+hash = "28628bfca855cfaf428fec7701ec41ccae2cf255ef64613960ed4ff097516afe"
 metafile = true
 
 [[files]]
