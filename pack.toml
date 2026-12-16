@@ -1,11 +1,11 @@
 name = "SkyWrite"
-version = "4.3"
+version = "4.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d9d24ea99ca40a151d141de776736990bd846fbf9d29c2fe8f209cb0a51a4f06"
+hash = "b23888d9aa5b44f725dec5c090d5c1ca9a736f40b87a0a01e77c58876ed8eced"
 
 [versions]
 minecraft = "1.21.1"

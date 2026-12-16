@@ -1117,14 +1117,6 @@ file = "config/ferritecore-mixin.toml"
 hash = "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78"
 
 [[files]]
-file = "config/fluid-common.toml"
-hash = "9d8d30a8a6f47b4d735372327274add9a6ca663c9037b6dce1060b544cdd8bcf"
-
-[[files]]
-file = "config/fluid-stressValues.v1.toml"
-hash = "a63110965f555aa0c3cd81b5c4e53867a66dc4935c7f8d5006f658cda36cb8d3"
-
-[[files]]
 file = "config/flywheel-client.toml"
 hash = "4ae4bcb313f7215d1466a36e008e0f20805c98e1aa5b46b154a81dbfdb098e9d"
 
@@ -2084,11 +2076,6 @@ metafile = true
 [[files]]
 file = "mods/create-factory-controller.pw.toml"
 hash = "40bd6daee77a424e5c28248aed740e55020b4ea79f56aafbbdcefdec63abd093"
-metafile = true
-
-[[files]]
-file = "mods/create-fluid.pw.toml"
-hash = "28628bfca855cfaf428fec7701ec41ccae2cf255ef64613960ed4ff097516afe"
 metafile = true
 
 [[files]]
