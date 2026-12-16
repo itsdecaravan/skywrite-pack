@@ -29,7 +29,7 @@ CurseForge app players: keep using the CurseForge version and press **Update** w
 
 ## Server
 
-See [`server/start.sh`](server/start.sh). It updates the pack, then starts NeoForge.
+[`server/update.sh`](server/update.sh) runs as a PufferPanel pre-start step: it syncs mods and configs from this repo, then PufferPanel starts NeoForge as usual. If the update fails, the server still starts.
 
 ## Releasing a new version (for the pack owner)
 
